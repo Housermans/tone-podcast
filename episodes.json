@@ -8,13 +8,6 @@
     "base": "shi",
     "words": [
      {
-      "hz": "失去",
-      "py": "shī qù",
-      "en": "to lose",
-      "tone": 1,
-      "t2": 4
-     },
-     {
       "hz": "时间",
       "py": "shí jiān",
       "en": "time",
@@ -34,19 +27,52 @@
       "en": "mayor",
       "tone": 4,
       "t2": 3
+     },
+     {
+      "hz": "始终",
+      "py": "shǐ zhōng",
+      "en": "from beginning to end",
+      "tone": 3,
+      "t2": 1
+     }
+    ]
+   },
+   {
+    "base": "ji",
+    "words": [
+     {
+      "hz": "及时",
+      "py": "jí shí",
+      "en": "timely",
+      "tone": 2,
+      "t2": 2
+     },
+     {
+      "hz": "机场",
+      "py": "jī chǎng",
+      "en": "airport",
+      "tone": 1,
+      "t2": 3
+     },
+     {
+      "hz": "集体",
+      "py": "jí tǐ",
+      "en": "collective",
+      "tone": 2,
+      "t2": 3
+     },
+     {
+      "hz": "记得",
+      "py": "jì de",
+      "en": "to remember",
+      "tone": 4,
+      "t2": 0
      }
     ]
    },
    {
     "base": "zhi",
     "words": [
-     {
-      "hz": "知识",
-      "py": "zhī shi",
-      "en": "knowledge",
-      "tone": 1,
-      "t2": 0
-     },
      {
       "hz": "直接",
       "py": "zhí jiē",
@@ -55,11 +81,11 @@
       "t2": 1
      },
      {
-      "hz": "只能",
-      "py": "zhǐ néng",
-      "en": "can only",
-      "tone": 3,
-      "t2": 2
+      "hz": "直播",
+      "py": "zhí bō",
+      "en": "to broadcast live",
+      "tone": 2,
+      "t2": 1
      },
      {
       "hz": "至今",
@@ -67,24 +93,34 @@
       "en": "so far",
       "tone": 4,
       "t2": 1
+     },
+     {
+      "hz": "直到",
+      "py": "zhí dào",
+      "en": "until",
+      "tone": 2,
+      "t2": 4
      }
     ]
-   },
+   }
+  ],
+  "title": "Tones 1: shi, ji, zhi",
+  "seconds": 493,
+  "bytes": 3942271
+ },
+ {
+  "n": 2,
+  "date": "2026-12-20",
+  "file": "tone-002.mp3",
+  "sounds": [
    {
     "base": "jie",
     "words": [
      {
-      "hz": "接到",
-      "py": "jiē dào",
-      "en": "to receive",
-      "tone": 1,
-      "t2": 4
-     },
-     {
-      "hz": "节目",
-      "py": "jié mù",
-      "en": "program",
-      "tone": 2,
+      "hz": "介绍",
+      "py": "jiè shào",
+      "en": "to introduce",
+      "tone": 4,
       "t2": 4
      },
      {
@@ -95,24 +131,21 @@
       "t2": 2
      },
      {
-      "hz": "介绍",
-      "py": "jiè shào",
-      "en": "to introduce",
-      "tone": 4,
+      "hz": "接到",
+      "py": "jiē dào",
+      "en": "to receive",
+      "tone": 1,
+      "t2": 4
+     },
+     {
+      "hz": "接受",
+      "py": "jiē shòu",
+      "en": "to accept",
+      "tone": 1,
       "t2": 4
      }
     ]
-   }
-  ],
-  "title": "Tones 1: shi, zhi, jie",
-  "seconds": 481,
-  "bytes": 3848576
- },
- {
-  "n": 2,
-  "date": "2026-12-20",
-  "file": "tone-002.mp3",
-  "sounds": [
+   },
    {
     "base": "da",
     "words": [
@@ -124,13 +157,6 @@
       "t2": 0
      },
      {
-      "hz": "达到",
-      "py": "dá dào",
-      "en": "to reach",
-      "tone": 2,
-      "t2": 4
-     },
-     {
       "hz": "打算",
       "py": "dǎ suàn",
       "en": "to plan",
@@ -138,10 +164,17 @@
       "t2": 4
      },
      {
-      "hz": "大大",
-      "py": "dà dà",
-      "en": "greatly",
-      "tone": 4,
+      "hz": "搭配",
+      "py": "dā pèi",
+      "en": "to pair up",
+      "tone": 1,
+      "t2": 4
+     },
+     {
+      "hz": "达到",
+      "py": "dá dào",
+      "en": "to reach",
+      "tone": 2,
       "t2": 4
      }
     ]
@@ -150,11 +183,11 @@
     "base": "yi",
     "words": [
      {
-      "hz": "医疗",
-      "py": "yī liáo",
-      "en": "medical treatment",
-      "tone": 1,
-      "t2": 2
+      "hz": "意见",
+      "py": "yì jiàn",
+      "en": "idea",
+      "tone": 4,
+      "t2": 4
      },
      {
       "hz": "移动",
@@ -164,38 +197,34 @@
       "t2": 4
      },
      {
-      "hz": "已经",
-      "py": "yǐ jīng",
-      "en": "already",
-      "tone": 3,
-      "t2": 1
+      "hz": "移民",
+      "py": "yí mín",
+      "en": "to immigrate",
+      "tone": 2,
+      "t2": 2
      },
      {
-      "hz": "意见",
-      "py": "yì jiàn",
-      "en": "idea",
+      "hz": "艺术",
+      "py": "yì shù",
+      "en": "art",
       "tone": 4,
       "t2": 4
      }
     ]
-   },
+   }
+  ],
+  "title": "Tones 2: jie, da, yi",
+  "seconds": 493,
+  "bytes": 3947262
+ },
+ {
+  "n": 3,
+  "date": "2026-12-21",
+  "file": "tone-003.mp3",
+  "sounds": [
    {
     "base": "qi",
     "words": [
-     {
-      "hz": "期待",
-      "py": "qī dài",
-      "en": "to look forward to",
-      "tone": 1,
-      "t2": 4
-     },
-     {
-      "hz": "其他",
-      "py": "qí tā",
-      "en": "other",
-      "tone": 2,
-      "t2": 1
-     },
      {
       "hz": "起床",
       "py": "qǐ chuáng",
@@ -209,19 +238,23 @@
       "en": "car",
       "tone": 4,
       "t2": 1
+     },
+     {
+      "hz": "期待",
+      "py": "qī dài",
+      "en": "to look forward to",
+      "tone": 1,
+      "t2": 4
+     },
+     {
+      "hz": "起飞",
+      "py": "qǐ fēi",
+      "en": "to take off",
+      "tone": 3,
+      "t2": 1
      }
     ]
-   }
-  ],
-  "title": "Tones 2: da, yi, qi",
-  "seconds": 499,
-  "bytes": 3992381
- },
- {
-  "n": 3,
-  "date": "2026-12-21",
-  "file": "tone-003.mp3",
-  "sounds": [
+   },
    {
     "base": "chu",
     "words": [
@@ -233,25 +266,25 @@
       "t2": 4
      },
      {
-      "hz": "除非",
-      "py": "chú fēi",
-      "en": "only if",
-      "tone": 2,
-      "t2": 1
-     },
-     {
-      "hz": "处于",
-      "py": "chǔ yú",
-      "en": "to be in",
-      "tone": 3,
-      "t2": 2
-     },
-     {
       "hz": "处处",
       "py": "chù chù",
       "en": "everywhere",
       "tone": 4,
       "t2": 4
+     },
+     {
+      "hz": "出发",
+      "py": "chū fā",
+      "en": "to set off",
+      "tone": 1,
+      "t2": 1
+     },
+     {
+      "hz": "除非",
+      "py": "chú fēi",
+      "en": "only if",
+      "tone": 2,
+      "t2": 1
      }
     ]
    },
@@ -266,10 +299,10 @@
       "t2": 3
      },
      {
-      "hz": "游客",
-      "py": "yóu kè",
-      "en": "traveler",
-      "tone": 2,
+      "hz": "优势",
+      "py": "yōu shì",
+      "en": "superiority",
+      "tone": 1,
       "t2": 4
      },
      {
@@ -280,24 +313,27 @@
       "t2": 0
      },
      {
-      "hz": "右边",
-      "py": "yòu bian",
-      "en": "right side",
-      "tone": 4,
-      "t2": 0
+      "hz": "优良",
+      "py": "yōu liáng",
+      "en": "fine",
+      "tone": 1,
+      "t2": 2
      }
     ]
-   },
+   }
+  ],
+  "title": "Tones 3: qi, chu, you",
+  "seconds": 514,
+  "bytes": 4112767
+ },
+ {
+  "n": 4,
+  "date": "2026-12-22",
+  "file": "tone-004.mp3",
+  "sounds": [
    {
     "base": "yan",
     "words": [
-     {
-      "hz": "烟囱",
-      "py": "yān cōng",
-      "en": "chimney",
-      "tone": 1,
-      "t2": 1
-     },
      {
       "hz": "颜色",
       "py": "yán sè",
@@ -313,24 +349,21 @@
       "t2": 0
      },
      {
-      "hz": "宴会",
-      "py": "yàn huì",
-      "en": "banquet",
-      "tone": 4,
-      "t2": 4
+      "hz": "延期",
+      "py": "yán qī",
+      "en": "to delay",
+      "tone": 2,
+      "t2": 1
+     },
+     {
+      "hz": "烟囱",
+      "py": "yān cōng",
+      "en": "chimney",
+      "tone": 1,
+      "t2": 1
      }
     ]
-   }
-  ],
-  "title": "Tones 3: chu, you, yan",
-  "seconds": 497,
-  "bytes": 3973760
- },
- {
-  "n": 4,
-  "date": "2026-12-22",
-  "file": "tone-004.mp3",
-  "sounds": [
+   },
    {
     "base": "wei",
     "words": [
@@ -342,11 +375,11 @@
       "t2": 4
      },
      {
-      "hz": "围巾",
-      "py": "wéi jīn",
-      "en": "scarf",
-      "tone": 2,
-      "t2": 1
+      "hz": "危险",
+      "py": "wēi xiǎn",
+      "en": "danger",
+      "tone": 1,
+      "t2": 3
      },
      {
       "hz": "伟大",
@@ -356,11 +389,11 @@
       "t2": 4
      },
      {
-      "hz": "味道",
-      "py": "wèi dao",
-      "en": "flavor",
-      "tone": 4,
-      "t2": 0
+      "hz": "围巾",
+      "py": "wéi jīn",
+      "en": "scarf",
+      "tone": 2,
+      "t2": 1
      }
     ]
    },
@@ -375,18 +408,18 @@
       "t2": 0
      },
      {
-      "hz": "无法",
-      "py": "wú fǎ",
-      "en": "unable",
-      "tone": 2,
-      "t2": 3
-     },
-     {
       "hz": "午饭",
       "py": "wǔ fàn",
       "en": "lunch",
       "tone": 3,
       "t2": 4
+     },
+     {
+      "hz": "无法",
+      "py": "wú fǎ",
+      "en": "unable",
+      "tone": 2,
+      "t2": 3
      },
      {
       "hz": "误会",
@@ -396,17 +429,20 @@
       "t2": 4
      }
     ]
-   },
+   }
+  ],
+  "title": "Tones 4: yan, wei, wu",
+  "seconds": 500,
+  "bytes": 3999871
+ },
+ {
+  "n": 5,
+  "date": "2026-12-23",
+  "file": "tone-005.mp3",
+  "sounds": [
    {
     "base": "fu",
     "words": [
-     {
-      "hz": "夫妇",
-      "py": "fū fù",
-      "en": "a couple",
-      "tone": 1,
-      "t2": 4
-     },
      {
       "hz": "服务",
       "py": "fú wù",
@@ -415,41 +451,31 @@
       "t2": 4
      },
      {
-      "hz": "辅助",
-      "py": "fǔ zhù",
-      "en": "to assist",
-      "tone": 3,
+      "hz": "夫妇",
+      "py": "fū fù",
+      "en": "a couple",
+      "tone": 1,
       "t2": 4
      },
      {
-      "hz": "父亲",
-      "py": "fù qīn",
-      "en": "father",
-      "tone": 4,
+      "hz": "夫妻",
+      "py": "fū qī",
+      "en": "husband and wife",
+      "tone": 1,
+      "t2": 1
+     },
+     {
+      "hz": "服装",
+      "py": "fú zhuāng",
+      "en": "dress",
+      "tone": 2,
       "t2": 1
      }
     ]
-   }
-  ],
-  "title": "Tones 4: wei, wu, fu",
-  "seconds": 518,
-  "bytes": 4148478
- },
- {
-  "n": 5,
-  "date": "2026-12-23",
-  "file": "tone-005.mp3",
-  "sounds": [
+   },
    {
     "base": "xiang",
     "words": [
-     {
-      "hz": "相同",
-      "py": "xiāng tóng",
-      "en": "identical",
-      "tone": 1,
-      "t2": 2
-     },
      {
       "hz": "详细",
       "py": "xiáng xì",
@@ -458,17 +484,24 @@
       "t2": 4
      },
      {
-      "hz": "想念",
-      "py": "xiǎng niàn",
-      "en": "to miss",
-      "tone": 3,
-      "t2": 4
+      "hz": "相同",
+      "py": "xiāng tóng",
+      "en": "identical",
+      "tone": 1,
+      "t2": 2
      },
      {
       "hz": "项目",
       "py": "xiàng mù",
       "en": "item",
       "tone": 4,
+      "t2": 4
+     },
+     {
+      "hz": "想念",
+      "py": "xiǎng niàn",
+      "en": "to miss",
+      "tone": 3,
       "t2": 4
      }
     ]
@@ -491,21 +524,31 @@
       "t2": 4
      },
      {
-      "hz": "抵达",
-      "py": "dǐ dá",
-      "en": "to arrive",
-      "tone": 3,
-      "t2": 2
-     },
-     {
       "hz": "地点",
       "py": "dì diǎn",
       "en": "place",
       "tone": 4,
       "t2": 3
+     },
+     {
+      "hz": "低下",
+      "py": "dī xià",
+      "en": "low status",
+      "tone": 1,
+      "t2": 4
      }
     ]
-   },
+   }
+  ],
+  "title": "Tones 5: fu, xiang, di",
+  "seconds": 525,
+  "bytes": 4204544
+ },
+ {
+  "n": 6,
+  "date": "2026-12-24",
+  "file": "tone-006.mp3",
+  "sounds": [
    {
     "base": "zhu",
     "words": [
@@ -517,13 +560,6 @@
       "t2": 4
      },
      {
-      "hz": "逐步",
-      "py": "zhú bù",
-      "en": "progressively",
-      "tone": 2,
-      "t2": 4
-     },
-     {
       "hz": "主人",
       "py": "zhǔ rén",
       "en": "master",
@@ -531,33 +567,37 @@
       "t2": 2
      },
      {
-      "hz": "住房",
-      "py": "zhù fáng",
-      "en": "housing",
-      "tone": 4,
-      "t2": 2
+      "hz": "主要",
+      "py": "zhǔ yào",
+      "en": "main",
+      "tone": 3,
+      "t2": 4
+     },
+     {
+      "hz": "逐步",
+      "py": "zhú bù",
+      "en": "progressively",
+      "tone": 2,
+      "t2": 4
      }
     ]
-   }
-  ],
-  "title": "Tones 5: xiang, di, zhu",
-  "seconds": 510,
-  "bytes": 4083777
- },
- {
-  "n": 6,
-  "date": "2026-12-24",
-  "file": "tone-006.mp3",
-  "sounds": [
+   },
    {
     "base": "shu",
     "words": [
      {
-      "hz": "书包",
-      "py": "shū bāo",
-      "en": "schoolbag",
-      "tone": 1,
-      "t2": 1
+      "hz": "数字",
+      "py": "shù zì",
+      "en": "numeral",
+      "tone": 4,
+      "t2": 4
+     },
+     {
+      "hz": "数量",
+      "py": "shù liàng",
+      "en": "amount",
+      "tone": 4,
+      "t2": 4
      },
      {
       "hz": "熟练",
@@ -567,18 +607,11 @@
       "t2": 4
      },
      {
-      "hz": "属于",
-      "py": "shǔ yú",
-      "en": "to be classified as",
-      "tone": 3,
-      "t2": 2
-     },
-     {
-      "hz": "数字",
-      "py": "shù zì",
-      "en": "numeral",
-      "tone": 4,
-      "t2": 4
+      "hz": "熟悉",
+      "py": "shú xī",
+      "en": "to be familiar with",
+      "tone": 2,
+      "t2": 1
      }
     ]
    },
@@ -593,10 +626,17 @@
       "t2": 3
      },
      {
-      "hz": "神话",
-      "py": "shén huà",
-      "en": "legend",
-      "tone": 2,
+      "hz": "甚至",
+      "py": "shèn zhì",
+      "en": "even",
+      "tone": 4,
+      "t2": 4
+     },
+     {
+      "hz": "渗透",
+      "py": "shèn tòu",
+      "en": "to permeate",
+      "tone": 4,
       "t2": 4
      },
      {
@@ -605,37 +645,33 @@
       "en": "to examine",
       "tone": 3,
       "t2": 2
-     },
-     {
-      "hz": "甚至",
-      "py": "shèn zhì",
-      "en": "even",
-      "tone": 4,
-      "t2": 4
      }
     ]
-   },
+   }
+  ],
+  "title": "Tones 6: zhu, shu, shen",
+  "seconds": 505,
+  "bytes": 4041921
+ },
+ {
+  "n": 7,
+  "date": "2026-12-25",
+  "file": "tone-007.mp3",
+  "sounds": [
    {
     "base": "sheng",
     "words": [
      {
-      "hz": "生病",
-      "py": "shēng bìng",
-      "en": "to fall ill",
-      "tone": 1,
-      "t2": 4
-     },
-     {
-      "hz": "绳子",
-      "py": "shéng zi",
-      "en": "cord",
-      "tone": 2,
-      "t2": 0
-     },
-     {
       "hz": "省略",
       "py": "shěng lüè",
       "en": "to leave out",
+      "tone": 3,
+      "t2": 4
+     },
+     {
+      "hz": "省会",
+      "py": "shěng huì",
+      "en": "provincial capital",
       "tone": 3,
       "t2": 4
      },
@@ -645,28 +681,25 @@
       "en": "victory",
       "tone": 4,
       "t2": 4
+     },
+     {
+      "hz": "盛行",
+      "py": "shèng xíng",
+      "en": "to be in vogue",
+      "tone": 4,
+      "t2": 2
      }
     ]
-   }
-  ],
-  "title": "Tones 6: shu, shen, sheng",
-  "seconds": 509,
-  "bytes": 4074563
- },
- {
-  "n": 7,
-  "date": "2026-12-25",
-  "file": "tone-007.mp3",
-  "sounds": [
+   },
    {
     "base": "qian",
     "words": [
      {
-      "hz": "千克",
-      "py": "qiān kè",
-      "en": "kilogram",
-      "tone": 1,
-      "t2": 4
+      "hz": "谴责",
+      "py": "qiǎn zé",
+      "en": "to denounce",
+      "tone": 3,
+      "t2": 2
      },
      {
       "hz": "前边",
@@ -676,18 +709,18 @@
       "t2": 0
      },
      {
-      "hz": "谴责",
-      "py": "qiǎn zé",
-      "en": "to denounce",
-      "tone": 3,
-      "t2": 2
+      "hz": "千克",
+      "py": "qiān kè",
+      "en": "kilogram",
+      "tone": 1,
+      "t2": 4
      },
      {
-      "hz": "歉意",
-      "py": "qiàn yì",
-      "en": "apology",
-      "tone": 4,
-      "t2": 4
+      "hz": "前天",
+      "py": "qián tiān",
+      "en": "the day before yesterday",
+      "tone": 2,
+      "t2": 1
      }
     ]
    },
@@ -695,11 +728,11 @@
     "base": "xian",
     "words": [
      {
-      "hz": "先进",
-      "py": "xiān jìn",
-      "en": "advanced",
-      "tone": 1,
-      "t2": 4
+      "hz": "现场",
+      "py": "xiàn chǎng",
+      "en": "the scene",
+      "tone": 4,
+      "t2": 3
      },
      {
       "hz": "衔接",
@@ -716,50 +749,17 @@
       "t2": 0
      },
      {
-      "hz": "现场",
-      "py": "xiàn chǎng",
-      "en": "the scene",
-      "tone": 4,
-      "t2": 3
-     }
-    ]
-   },
-   {
-    "base": "xi",
-    "words": [
-     {
-      "hz": "西边",
-      "py": "xī biān",
-      "en": "west",
-      "tone": 1,
-      "t2": 1
-     },
-     {
-      "hz": "习惯",
-      "py": "xí guàn",
-      "en": "habit",
+      "hz": "嫌疑",
+      "py": "xián yí",
+      "en": "suspicion",
       "tone": 2,
-      "t2": 4
-     },
-     {
-      "hz": "喜爱",
-      "py": "xǐ ài",
-      "en": "to like",
-      "tone": 3,
-      "t2": 4
-     },
-     {
-      "hz": "系列",
-      "py": "xì liè",
-      "en": "series",
-      "tone": 4,
-      "t2": 4
+      "t2": 2
      }
     ]
    }
   ],
-  "title": "Tones 7: qian, xian, xi",
-  "seconds": 527,
-  "bytes": 4214529
+  "title": "Tones 7: sheng, qian, xian",
+  "seconds": 520,
+  "bytes": 4160580
  }
 ]
