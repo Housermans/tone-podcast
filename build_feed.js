@@ -7,14 +7,15 @@ const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Amsterdam' })
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const eps = JSON.parse(fs.readFileSync(path.join(__dirname, 'episodes.json'), 'utf8')).filter(e => e.date <= today && fs.existsSync(path.join(__dirname, 'episodes', e.file))).reverse();
 const hms = s => [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60].map(x => String(x).padStart(2, '0')).join(':');
-const notes = e => e.sounds.map(s => s.base + ': ' + s.words.map(w => `${w.hz} ${w.py} (${w.en})`).join(', ')).join('. ') + '. Recordings: audio-cmn (CC-BY-SA), Chen Wang and Yue Tan.';
+const notes = e => e.sounds.map(s => s.base + ': ' + s.words.map(w => `${w.hz} ${w.py} (${w.en})`).join(', ')).join('. ') + '. Recordings: Audio-CMN (CC BY-SA 4.0), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez.';
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Tone practice</title>
 <link>${base}/</link>
 <language>en</language>
-<description>A few Mandarin sounds a day in their four tones, in words, and a round of "which tone was that?". Chinese recordings from audio-cmn (github.com/hugolpz/audio-cmn, CC-BY-SA) by Chen Wang and Yue Tan.</description>
+<description>A few Mandarin sounds a day in their four tones, in words, and a round of "which tone was that?". The Chinese is spoken by native speakers: Audio-CMN (github.com/hugolpz/audio-cmn, CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. Episodes shared under CC BY-SA 4.0. Credits: ${base}/</description>
+<copyright>CC BY-SA 4.0. Recordings: Audio-CMN, Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez</copyright>
 <itunes:author>学而时习</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 <itunes:block>yes</itunes:block>
@@ -34,5 +35,5 @@ fs.mkdirSync(path.join(__dirname, 'public', 'episodes'), { recursive: true });
 fs.writeFileSync(path.join(__dirname, 'public', 'feed.xml'), xml);
 for (const e of eps) fs.copyFileSync(path.join(__dirname, 'episodes', e.file), path.join(__dirname, 'public', 'episodes', e.file));
 if (fs.existsSync(path.join(__dirname, 'cover.png'))) fs.copyFileSync(path.join(__dirname, 'cover.png'), path.join(__dirname, 'public', 'cover.png'));
-fs.writeFileSync(path.join(__dirname, 'public', 'index.html'), `<!doctype html><meta charset="utf-8"><title>Tone practice</title><p>Podcast feed: <a href="feed.xml">${base}/feed.xml</a>`);
+fs.writeFileSync(path.join(__dirname, 'public', 'index.html'), `<!doctype html><meta charset="utf-8"><title>Tone practice</title><p>Podcast feed: <a href="feed.xml">${base}/feed.xml</a><p>The Chinese is spoken by native speakers: <a href="https://github.com/hugolpz/audio-cmn/">Audio-CMN</a> (CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. Silence was cut, the volume levelled, and the clips joined with pauses and an English guide (a computer voice). Meanings: CC-CEDICT (CC BY-SA 4.0). The episodes are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.`);
 console.log(`${eps.length} episodes in the feed (up to ${today})`);
