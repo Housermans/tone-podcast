@@ -1,6 +1,6 @@
 # Tone practice
 
-A podcast feed for hearing Mandarin tones: two sounds a day, each in its four tones, then in words, then practice in naming the tone, and a short story to end with.
+A podcast feed for hearing Mandarin tones: one sound a day in its four tones, then in words, then practice in naming the tone, and a short story to end with.
 
 Feed: <https://housermans.github.io/tone-podcast/feed.xml>
 

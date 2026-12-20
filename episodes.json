@@ -432,7 +432,7 @@
  },
  {
   "n": 5,
-  "date": "2026-12-22",
+  "date": "2026-12-21",
   "file": "tone-005.mp3",
   "sounds": [
    {
@@ -467,45 +467,20 @@
       "t2": 2
      }
     ]
-   },
-   {
-    "base": "wu",
-    "words": [
-     {
-      "hz": "无法",
-      "py": "wú fǎ",
-      "en": "unable",
-      "tone": 2,
-      "t2": 3
-     },
-     {
-      "hz": "屋子",
-      "py": "wū zi",
-      "en": "house",
-      "tone": 1,
-      "t2": 0
-     },
-     {
-      "hz": "误会",
-      "py": "wù huì",
-      "en": "to misunderstand",
-      "tone": 4,
-      "t2": 4
-     },
-     {
-      "hz": "午饭",
-      "py": "wǔ fàn",
-      "en": "lunch",
-      "tone": 3,
-      "t2": 4
-     }
-    ]
    }
   ],
   "story": {
    "id": 3,
    "title": "Grandpa's computer",
    "zh": "爷爷有一个电脑。他每天问：“这是什么？那是什么？”今天他很高兴。他说：“我会用电脑了！”奶奶问：“你会写什么？”爷爷说：“我只会写我的名字。”",
+   "lines": [
+    "爷爷有一个电脑。",
+    "他每天问：“这是什么？那是什么？”",
+    "今天他很高兴。",
+    "他说：“我会用电脑了！”",
+    "奶奶问：“你会写什么？”",
+    "爷爷说：“我只会写我的名字。”"
+   ],
    "q": "爷爷会写什么？",
    "a": "他只会写他的名字。",
    "en": "Grandpa has a computer. Every day he asks: \"What is this? What is that?\" Today he is very happy. He says: \"I can use the computer now!\" Grandma asks: \"What can you write?\" Grandpa says: \"I can only write my name.\""
@@ -513,7 +488,6 @@
   "keys": [
    "title",
    "sounds",
-   "sound",
    "tone",
    "yousay",
    "four",
@@ -522,7 +496,6 @@
    "low",
    "odd",
    "odd.a",
-   "which",
    "pairs",
    "pairs.a",
    "starts",
@@ -531,32 +504,93 @@
    "story.a",
    "bye"
   ],
-  "title": "Tones 5: wei, wu",
-  "seconds": 579,
-  "bytes": 4629050
+  "title": "Tones 5: wei",
+  "seconds": 416,
+  "bytes": 3332278
  },
  {
   "n": 6,
-  "date": "2026-12-23",
+  "date": "2026-12-22",
   "file": "tone-006.mp3",
+  "sounds": [
+   {
+    "base": "wu",
+    "words": [
+     {
+      "hz": "屋子",
+      "py": "wū zi",
+      "en": "house",
+      "tone": 1,
+      "t2": 0
+     },
+     {
+      "hz": "污染",
+      "py": "wū rǎn",
+      "en": "to pollute",
+      "tone": 1,
+      "t2": 3
+     },
+     {
+      "hz": "午饭",
+      "py": "wǔ fàn",
+      "en": "lunch",
+      "tone": 3,
+      "t2": 4
+     },
+     {
+      "hz": "武器",
+      "py": "wǔ qì",
+      "en": "weapon",
+      "tone": 3,
+      "t2": 4
+     }
+    ]
+   }
+  ],
+  "story": {
+   "id": 4,
+   "title": "Dumplings",
+   "zh": "丽丽很喜欢饺子。早上她吃饺子，中午她吃饺子。晚上妈妈问：“你想吃什么？”丽丽说：“饺子！”妈妈说：“没有饺子了。你都吃了。”",
+   "lines": [
+    "丽丽很喜欢饺子。",
+    "早上她吃饺子，中午她吃饺子。",
+    "晚上妈妈问：“你想吃什么？”",
+    "丽丽说：“饺子！”",
+    "妈妈说：“没有饺子了。你都吃了。”"
+   ],
+   "q": "丽丽喜欢吃什么？",
+   "a": "她喜欢吃饺子。",
+   "en": "Lili likes dumplings very much. In the morning she eats dumplings, at noon she eats dumplings. In the evening mum asks: \"What would you like to eat?\" Lili says: \"Dumplings!\" Mum says: \"There are no dumplings left. You ate them all.\""
+  },
+  "keys": [
+   "title",
+   "sounds",
+   "tone",
+   "yousay",
+   "four",
+   "oncemore",
+   "words",
+   "which",
+   "pairs",
+   "pairs.a",
+   "mix",
+   "story",
+   "story.q",
+   "story.a",
+   "bye"
+  ],
+  "title": "Tones 6: wu",
+  "seconds": 406,
+  "bytes": 3251637
+ },
+ {
+  "n": 7,
+  "date": "2026-12-23",
+  "file": "tone-007.mp3",
   "sounds": [
    {
     "base": "fu",
     "words": [
-     {
-      "hz": "夫妇",
-      "py": "fū fù",
-      "en": "a couple",
-      "tone": 1,
-      "t2": 4
-     },
-     {
-      "hz": "夫妻",
-      "py": "fū qī",
-      "en": "husband and wife",
-      "tone": 1,
-      "t2": 1
-     },
      {
       "hz": "辅助",
       "py": "fǔ zhù",
@@ -570,9 +604,67 @@
       "en": "axe",
       "tone": 3,
       "t2": 0
+     },
+     {
+      "hz": "父亲",
+      "py": "fù qīn",
+      "en": "father",
+      "tone": 4,
+      "t2": 1
+     },
+     {
+      "hz": "腐败",
+      "py": "fǔ bài",
+      "en": "corruption",
+      "tone": 3,
+      "t2": 4
      }
     ]
-   },
+   }
+  ],
+  "story": {
+   "id": 5,
+   "title": "Coffee or tea",
+   "zh": "马克问朋友：“你要咖啡还是茶？”朋友说：“我要茶，谢谢。”马克说：“对不起，我没有茶。”朋友说：“那我要咖啡。”马克说：“我也没有咖啡。你喝水吗？”",
+   "lines": [
+    "马克问朋友：“你要咖啡还是茶？”",
+    "朋友说：“我要茶，谢谢。”",
+    "马克说：“对不起，我没有茶。”",
+    "朋友说：“那我要咖啡。”",
+    "马克说：“我也没有咖啡。你喝水吗？”"
+   ],
+   "q": "马克有茶吗？",
+   "a": "没有。他只有水。",
+   "en": "Mark asks his friend: \"Do you want coffee or tea?\" The friend says: \"Tea, please.\" Mark says: \"Sorry, I have no tea.\" The friend says: \"Then I'll have coffee.\" Mark says: \"I have no coffee either. Would you like water?\""
+  },
+  "keys": [
+   "title",
+   "sounds",
+   "tone",
+   "yousay",
+   "four",
+   "oncemore",
+   "words",
+   "same",
+   "same.no",
+   "same.yes",
+   "pairs",
+   "pairs.a",
+   "starts",
+   "story",
+   "story.q",
+   "story.a",
+   "bye"
+  ],
+  "title": "Tones 7: fu",
+  "seconds": 385,
+  "bytes": 3083829
+ },
+ {
+  "n": 8,
+  "date": "2026-12-24",
+  "file": "tone-008.mp3",
+  "sounds": [
    {
     "base": "xiang",
     "words": [
@@ -584,18 +676,11 @@
       "t2": 4
      },
      {
-      "hz": "项目",
-      "py": "xiàng mù",
-      "en": "item",
-      "tone": 4,
+      "hz": "想念",
+      "py": "xiǎng niàn",
+      "en": "to miss",
+      "tone": 3,
       "t2": 4
-     },
-     {
-      "hz": "相声",
-      "py": "xiàng sheng",
-      "en": "comic dialogue",
-      "tone": 4,
-      "t2": 0
      },
      {
       "hz": "相同",
@@ -603,30 +688,43 @@
       "en": "identical",
       "tone": 1,
       "t2": 2
+     },
+     {
+      "hz": "想象",
+      "py": "xiǎng xiàng",
+      "en": "to imagine",
+      "tone": 3,
+      "t2": 4
      }
     ]
    }
   ],
   "story": {
-   "id": 4,
-   "title": "Dumplings",
-   "zh": "丽丽很喜欢饺子。早上她吃饺子，中午她吃饺子。晚上妈妈问：“你想吃什么？”丽丽说：“饺子！”妈妈说：“没有饺子了。你都吃了。”",
-   "q": "丽丽喜欢吃什么？",
-   "a": "她喜欢吃饺子。",
-   "en": "Lili likes dumplings very much. In the morning she eats dumplings, at noon she eats dumplings. In the evening mum asks: \"What would you like to eat?\" Lili says: \"Dumplings!\" Mum says: \"There are no dumplings left. You ate them all.\""
+   "id": 6,
+   "title": "How old?",
+   "zh": "弟弟五岁。他很聪明。他问爸爸：“你多大？”爸爸说：“我四十七岁。”弟弟说：“哇，你很老！”爸爸说：“爷爷九十九岁。”弟弟说：“那你是孩子！”",
+   "lines": [
+    "弟弟五岁。他很聪明。",
+    "他问爸爸：“你多大？”",
+    "爸爸说：“我四十七岁。”",
+    "弟弟说：“哇，你很老！”",
+    "爸爸说：“爷爷九十九岁。”",
+    "弟弟说：“那你是孩子！”"
+   ],
+   "q": "爸爸多大？",
+   "a": "爸爸四十七岁。",
+   "en": "Little brother is five. He is very clever. He asks dad: \"How old are you?\" Dad says: \"I am forty-seven.\" Little brother says: \"Wow, you are very old!\" Dad says: \"Grandpa is ninety-nine.\" Little brother says: \"Then you are a child!\""
   },
   "keys": [
    "title",
    "sounds",
-   "sound",
    "tone",
    "yousay",
    "four",
    "oncemore",
    "words",
-   "which",
-   "same",
-   "same.yes",
+   "odd",
+   "odd.a",
    "pairs",
    "pairs.a",
    "mix",
@@ -635,14 +733,14 @@
    "story.a",
    "bye"
   ],
-  "title": "Tones 6: fu, xiang",
-  "seconds": 564,
-  "bytes": 4515964
+  "title": "Tones 8: xiang",
+  "seconds": 404,
+  "bytes": 3235896
  },
  {
-  "n": 7,
-  "date": "2026-12-24",
-  "file": "tone-007.mp3",
+  "n": 9,
+  "date": "2026-12-25",
+  "file": "tone-009.mp3",
   "sounds": [
    {
     "base": "di",
@@ -655,267 +753,24 @@
       "t2": 2
      },
      {
-      "hz": "抵抗",
-      "py": "dǐ kàng",
-      "en": "to resist",
-      "tone": 3,
-      "t2": 4
-     },
-     {
-      "hz": "地点",
-      "py": "dì diǎn",
-      "en": "place",
-      "tone": 4,
-      "t2": 3
-     },
-     {
-      "hz": "抵制",
-      "py": "dǐ zhì",
-      "en": "to resist",
-      "tone": 3,
-      "t2": 4
-     }
-    ]
-   },
-   {
-    "base": "zhu",
-    "words": [
-     {
-      "hz": "住房",
-      "py": "zhù fáng",
-      "en": "housing",
-      "tone": 4,
-      "t2": 2
-     },
-     {
-      "hz": "主人",
-      "py": "zhǔ rén",
-      "en": "master",
-      "tone": 3,
-      "t2": 2
-     },
-     {
-      "hz": "逐步",
-      "py": "zhú bù",
-      "en": "progressively",
+      "hz": "的确",
+      "py": "dí què",
+      "en": "really",
       "tone": 2,
       "t2": 4
      },
      {
-      "hz": "主要",
-      "py": "zhǔ yào",
-      "en": "main",
-      "tone": 3,
-      "t2": 4
-     }
-    ]
-   }
-  ],
-  "story": {
-   "id": 5,
-   "title": "Coffee or tea",
-   "zh": "马克问朋友：“你要咖啡还是茶？”朋友说：“我要茶，谢谢。”马克说：“对不起，我没有茶。”朋友说：“那我要咖啡。”马克说：“我也没有咖啡。你喝水吗？”",
-   "q": "马克有茶吗？",
-   "a": "没有。他只有水。",
-   "en": "Mark asks his friend: \"Do you want coffee or tea?\" The friend says: \"Tea, please.\" Mark says: \"Sorry, I have no tea.\" The friend says: \"Then I'll have coffee.\" Mark says: \"I have no coffee either. Would you like water?\""
-  },
-  "keys": [
-   "title",
-   "sounds",
-   "sound",
-   "tone",
-   "yousay",
-   "four",
-   "oncemore",
-   "words",
-   "same",
-   "same.yes",
-   "same.no",
-   "odd",
-   "odd.a",
-   "pairs",
-   "pairs.a",
-   "starts",
-   "story",
-   "story.q",
-   "story.a",
-   "bye"
-  ],
-  "title": "Tones 7: di, zhu",
-  "seconds": 543,
-  "bytes": 4344506
- },
- {
-  "n": 8,
-  "date": "2026-12-25",
-  "file": "tone-008.mp3",
-  "sounds": [
-   {
-    "base": "shu",
-    "words": [
-     {
-      "hz": "熟练",
-      "py": "shú liàn",
-      "en": "practiced",
-      "tone": 2,
-      "t2": 4
-     },
-     {
-      "hz": "属于",
-      "py": "shǔ yú",
-      "en": "to be classified as",
-      "tone": 3,
-      "t2": 2
-     },
-     {
-      "hz": "书包",
-      "py": "shū bāo",
-      "en": "schoolbag",
+      "hz": "低温",
+      "py": "dī wēn",
+      "en": "low temperature",
       "tone": 1,
       "t2": 1
      },
      {
-      "hz": "暑假",
-      "py": "shǔ jià",
-      "en": "summer vacation",
+      "hz": "抵抗",
+      "py": "dǐ kàng",
+      "en": "to resist",
       "tone": 3,
-      "t2": 4
-     }
-    ]
-   },
-   {
-    "base": "shen",
-    "words": [
-     {
-      "hz": "神话",
-      "py": "shén huà",
-      "en": "legend",
-      "tone": 2,
-      "t2": 4
-     },
-     {
-      "hz": "甚至",
-      "py": "shèn zhì",
-      "en": "even",
-      "tone": 4,
-      "t2": 4
-     },
-     {
-      "hz": "审查",
-      "py": "shěn chá",
-      "en": "to examine",
-      "tone": 3,
-      "t2": 2
-     },
-     {
-      "hz": "渗透",
-      "py": "shèn tòu",
-      "en": "to permeate",
-      "tone": 4,
-      "t2": 4
-     }
-    ]
-   }
-  ],
-  "story": {
-   "id": 6,
-   "title": "How old?",
-   "zh": "弟弟五岁。他很聪明。他问爸爸：“你多大？”爸爸说：“我四十七岁。”弟弟说：“哇，你很老！”爸爸说：“爷爷九十九岁。”弟弟说：“那你是孩子！”",
-   "q": "爸爸多大？",
-   "a": "爸爸四十七岁。",
-   "en": "Little brother is five. He is very clever. He asks dad: \"How old are you?\" Dad says: \"I am forty-seven.\" Little brother says: \"Wow, you are very old!\" Dad says: \"Grandpa is ninety-nine.\" Little brother says: \"Then you are a child!\""
-  },
-  "keys": [
-   "title",
-   "sounds",
-   "sound",
-   "tone",
-   "yousay",
-   "four",
-   "oncemore",
-   "words",
-   "odd",
-   "odd.a",
-   "which",
-   "pairs",
-   "pairs.a",
-   "mix",
-   "story",
-   "story.q",
-   "story.a",
-   "bye"
-  ],
-  "title": "Tones 8: shu, shen",
-  "seconds": 528,
-  "bytes": 4224892
- },
- {
-  "n": 9,
-  "date": "2026-12-26",
-  "file": "tone-009.mp3",
-  "sounds": [
-   {
-    "base": "sheng",
-    "words": [
-     {
-      "hz": "省略",
-      "py": "shěng lüè",
-      "en": "to leave out",
-      "tone": 3,
-      "t2": 4
-     },
-     {
-      "hz": "绳子",
-      "py": "shéng zi",
-      "en": "cord",
-      "tone": 2,
-      "t2": 0
-     },
-     {
-      "hz": "生病",
-      "py": "shēng bìng",
-      "en": "to fall ill",
-      "tone": 1,
-      "t2": 4
-     },
-     {
-      "hz": "省会",
-      "py": "shěng huì",
-      "en": "provincial capital",
-      "tone": 3,
-      "t2": 4
-     }
-    ]
-   },
-   {
-    "base": "qian",
-    "words": [
-     {
-      "hz": "千克",
-      "py": "qiān kè",
-      "en": "kilogram",
-      "tone": 1,
-      "t2": 4
-     },
-     {
-      "hz": "歉意",
-      "py": "qiàn yì",
-      "en": "apology",
-      "tone": 4,
-      "t2": 4
-     },
-     {
-      "hz": "谴责",
-      "py": "qiǎn zé",
-      "en": "to denounce",
-      "tone": 3,
-      "t2": 2
-     },
-     {
-      "hz": "千万",
-      "py": "qiān wàn",
-      "en": "ten million",
-      "tone": 1,
       "t2": 4
      }
     ]
@@ -925,6 +780,13 @@
    "id": 7,
    "title": "The cake",
    "zh": "今天老板很高兴。他说：“我买了蛋糕，大家一起吃！”同事们都很高兴。可是蛋糕很小，我们有二十个同事。老板说：“没关系，我先吃。”",
+   "lines": [
+    "今天老板很高兴。",
+    "他说：“我买了蛋糕，大家一起吃！”",
+    "同事们都很高兴。",
+    "可是蛋糕很小，我们有二十个同事。",
+    "老板说：“没关系，我先吃。”"
+   ],
    "q": "谁买了蛋糕？",
    "a": "老板买了蛋糕。",
    "en": "Today the boss is very happy. He says: \"I bought a cake, let's all eat it together!\" The colleagues are all very happy. But the cake is very small, and we have twenty colleagues. The boss says: \"No problem, I'll eat first.\""
@@ -932,16 +794,12 @@
   "keys": [
    "title",
    "sounds",
-   "sound",
    "tone",
    "yousay",
    "four",
    "oncemore",
    "words",
    "which",
-   "same",
-   "same.no",
-   "same.yes",
    "pairs",
    "pairs.a",
    "starts",
@@ -950,8 +808,8 @@
    "story.a",
    "bye"
   ],
-  "title": "Tones 9: sheng, qian",
-  "seconds": 503,
-  "bytes": 4026942
+  "title": "Tones 9: di",
+  "seconds": 352,
+  "bytes": 2818293
  }
 ]

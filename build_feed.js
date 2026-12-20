@@ -7,14 +7,19 @@ const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Amsterdam' })
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const eps = JSON.parse(fs.readFileSync(path.join(__dirname, 'episodes.json'), 'utf8')).filter(e => e.date <= today && fs.existsSync(path.join(__dirname, 'episodes', e.file))).reverse();
 const hms = s => [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60].map(x => String(x).padStart(2, '0')).join(':');
-const notes = e => e.sounds.map(s => s.base + ': ' + s.words.map(w => `${w.hz} ${w.py} (${w.en})`).join(', ')).join('. ') + '.' + (e.story ? ` Story: ${e.story.zh} ${e.story.q} ${e.story.a} (${e.story.en})` : '') + ' Recordings: Audio-CMN (CC BY-SA 4.0), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez.';
+// The notes of an episode, in HTML with bold headings (he asked on 20 December 2026 for notes that are easier to read)
+const CREDIT = 'Audio-CMN (CC BY-SA 4.0), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. Guide and story: a computer voice.';
+const notes = e => [
+  ...e.sounds.flatMap(s => [`<b>Sound: ${esc(s.base)}</b>`, ...s.words.map(w => `${esc(w.hz)} ${esc(w.py)}: ${esc(w.en)}`)]),
+  ...(e.story ? ['', `<b>Story: ${esc(e.story.title)}</b>`, ...(e.story.lines || [e.story.zh]).map(esc), '', `<b>Question</b> ${esc(e.story.q)}`, `<b>Answer</b> ${esc(e.story.a)}`, '', '<b>In English</b>', esc(e.story.en)] : []),
+  '', '<b>Recordings</b>', esc(CREDIT)].join('<br>');
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
 <title>Tone practice</title>
 <link>${base}/</link>
 <language>en</language>
-<description>Two Mandarin sounds a day in their four tones and in words, practice in naming the tone, and a short story. The Chinese is spoken by native speakers: Audio-CMN (github.com/hugolpz/audio-cmn, CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. Episodes shared under CC BY-SA 4.0. Credits: ${base}/</description>
+<description>A Mandarin sound a day in its four tones and in words, practice in naming the tone, and a short story. The Chinese is spoken by native speakers: Audio-CMN (github.com/hugolpz/audio-cmn, CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. Episodes shared under CC BY-SA 4.0. Credits: ${base}/</description>
 <copyright>CC BY-SA 4.0. Recordings: Audio-CMN, Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez</copyright>
 <itunes:author>学而时习</itunes:author>
 <itunes:explicit>false</itunes:explicit>
@@ -24,7 +29,7 @@ ${eps.map(e => `<item>
 <title>${esc(e.title)}</title>
 <guid isPermaLink="false">tone-${e.n}</guid>
 <pubDate>${new Date(e.date + 'T05:00:00Z').toUTCString()}</pubDate>
-<description>${esc(notes(e))}</description>
+<description><![CDATA[${notes(e)}]]></description>
 <enclosure url="${base}/episodes/${e.file}" length="${e.bytes}" type="audio/mpeg"/>
 <itunes:duration>${hms(e.seconds)}</itunes:duration>
 </item>`).join('\n')}
