@@ -577,11 +577,12 @@
    "story",
    "story.q",
    "story.a",
+   "story.en",
    "bye"
   ],
   "title": "Tones 6: wu",
-  "seconds": 406,
-  "bytes": 3251637
+  "seconds": 452,
+  "bytes": 3619509
  },
  {
   "n": 7,
@@ -654,11 +655,12 @@
    "story",
    "story.q",
    "story.a",
+   "story.en",
    "bye"
   ],
   "title": "Tones 7: fu",
-  "seconds": 385,
-  "bytes": 3083829
+  "seconds": 432,
+  "bytes": 3457077
  },
  {
   "n": 8,
@@ -731,11 +733,12 @@
    "story",
    "story.q",
    "story.a",
+   "story.en",
    "bye"
   ],
   "title": "Tones 8: xiang",
-  "seconds": 404,
-  "bytes": 3235896
+  "seconds": 453,
+  "bytes": 3625464
  },
  {
   "n": 9,
@@ -806,10 +809,11 @@
    "story",
    "story.q",
    "story.a",
+   "story.en",
    "bye"
   ],
   "title": "Tones 9: di",
-  "seconds": 352,
-  "bytes": 2818293
+  "seconds": 398,
+  "bytes": 3185013
  }
 ]
