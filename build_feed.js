@@ -1,9 +1,12 @@
 // Writes the podcast feed (public/feed.xml) from episodes.json: every episode whose date has come, newest first.
-// Runs each morning in the feed repository's workflow, so an episode made in advance appears on its day.
+// Runs in the feed repository's workflow, so an episode made in advance appears for its day.
 //   node build_feed.js <base url, e.g. https://housermans.github.io/tone-podcast>
 const fs = require('fs'), path = require('path');
 const base = (process.argv[2] || '').replace(/\/$/, ''); if (!base) { console.error('usage: node build_feed.js <base url>'); process.exit(1); }
-const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Amsterdam' }).format(new Date());
+// An episode goes in at 18:00 (Amsterdam) the evening before its date. GitHub starts a scheduled run up to hours late
+// (six hours on 20 December 2026; on the 21st the morning run had not come by 7:00 and the day's episode was missing),
+// so the workflow tries every hour of the evening and the episode is there long before the morning.
+const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Amsterdam' }).format(new Date(Date.now() + 6 * 3600e3));
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const eps = JSON.parse(fs.readFileSync(path.join(__dirname, 'episodes.json'), 'utf8')).filter(e => e.date <= today && fs.existsSync(path.join(__dirname, 'episodes', e.file))).reverse();
 const hms = s => [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60].map(x => String(x).padStart(2, '0')).join(':');
@@ -28,7 +31,7 @@ const xml = `<?xml version="1.0" encoding="UTF-8"?>
 ${eps.map(e => `<item>
 <title>${esc(e.title)}</title>
 <guid isPermaLink="false">tone-${e.n}</guid>
-<pubDate>${new Date(e.date + 'T05:00:00Z').toUTCString()}</pubDate>
+<pubDate>${new Date(Date.parse(e.date + 'T17:00:00Z') - 864e5).toUTCString()}</pubDate>
 <description><![CDATA[${notes(e)}]]></description>
 <enclosure url="${base}/episodes/${e.file}" length="${e.bytes}" type="audio/mpeg"/>
 <itunes:duration>${hms(e.seconds)}</itunes:duration>
