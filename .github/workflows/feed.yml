@@ -16,3 +16,5 @@ jobs:
         with: { path: public }
       - id: deploy
         uses: actions/deploy-pages@v4
+      # tell the WebSub hub named in the feed that it changed, so podcast apps that listen to it fetch at once instead of on their own schedule
+      - run: curl -sS -o /dev/null -w '%{http_code}\n' -d hub.mode=publish --data-urlencode "hub.url=${{ steps.deploy.outputs.page_url }}feed.xml" https://pubsubhubbub.appspot.com/ || true

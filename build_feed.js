@@ -17,10 +17,12 @@ const notes = e => [
   ...(e.story ? ['', `<b>Story: ${esc(e.story.title)}</b>`, ...(e.story.lines || [e.story.zh]).map(esc), '', `<b>Question</b> ${esc(e.story.q)}`, `<b>Answer</b> ${esc(e.story.a)}`, '', '<b>In English</b>', esc(e.story.en)] : []),
   '', '<b>Recordings</b>', esc(CREDIT)].join('<br>');
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>Tone practice</title>
 <link>${base}/</link>
+<atom:link rel="self" type="application/rss+xml" href="${base}/feed.xml"/>
+<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <language>en</language>
 <description>A Mandarin sound a day in its four tones and in words, practice in naming the tone, and a short story. The Chinese is spoken by native speakers: Audio-CMN (github.com/hugolpz/audio-cmn, CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. Episodes shared under CC BY-SA 4.0. Credits: ${base}/</description>
 <copyright>CC BY-SA 4.0. Recordings: Audio-CMN, Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez</copyright>
