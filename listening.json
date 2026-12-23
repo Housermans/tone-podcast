@@ -1,0 +1,552 @@
+[
+ {
+  "n": 1,
+  "date": "2026-12-23",
+  "file": "listen-001.mp3",
+  "title": "Listening 1: The boss's breakfast",
+  "sentences": [
+   {
+    "hz": "妈妈，我想你了。",
+    "en": "Mum, I miss you."
+   },
+   {
+    "hz": "我认识她九年了。",
+    "en": "I've known her for nine years."
+   },
+   {
+    "hz": "明天上午可以吗？",
+    "en": "Is tomorrow morning OK?"
+   },
+   {
+    "hz": "美国很大，人很多。",
+    "en": "The USA is big, with lots of people."
+   }
+  ],
+  "story": {
+   "id": "wk1222",
+   "title": "老板的早饭",
+   "lines": [
+    [
+     "小文在一个小饭店工作。",
+     "Xiao Wen works in a small restaurant."
+    ],
+    [
+     "她很喜欢她的工作，因为饭店的菜很好吃。",
+     "She likes her job a lot, because the food at the restaurant is very good."
+    ],
+    [
+     "每天早上她八点半去上班。",
+     "Every morning she goes to work at half past eight."
+    ],
+    [
+     "她喝一杯咖啡，然后写今天的菜。",
+     "She drinks a cup of coffee and then writes down today's dishes."
+    ],
+    [
+     "今天老板很不高兴。他问：“小文，我的早饭在哪儿？”",
+     "Today the boss is not happy at all. He asks: \"Xiao Wen, where is my breakfast?\""
+    ],
+    [
+     "小文说：“我不知道。你的早饭是什么？”",
+     "Xiao Wen says: \"I do not know. What is your breakfast?\""
+    ],
+    [
+     "老板说：“两个包子。我买了包子，然后去喝茶了。”",
+     "The boss says: \"Two buns. I bought the buns and then went to drink tea.\""
+    ],
+    [
+     "小文说：“包子？我八点半吃了两个包子……”",
+     "Xiao Wen says: \"Buns? I ate two buns at half past eight…\""
+    ],
+    [
+     "老板问：“好吃吗？”",
+     "The boss asks: \"Were they good?\""
+    ],
+    [
+     "小文说：“非常好吃！对不起，老板！”",
+     "Xiao Wen says: \"Very good! Sorry, boss!\""
+    ],
+    [
+     "老板说：“没关系。明天你买早饭，然后我们一起吃。”",
+     "The boss says: \"Never mind. Tomorrow you buy breakfast, and then we eat it together.\""
+    ]
+   ],
+   "q": "谁吃了老板的早饭？",
+   "a": "小文吃了老板的早饭。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 390,
+  "bytes": 3124555
+ },
+ {
+  "n": 2,
+  "date": "2026-12-24",
+  "file": "listen-002.mp3",
+  "title": "Listening 2: Three bowls of noodles",
+  "sentences": [
+   {
+    "hz": "那个包是我的。",
+    "en": "That bag is mine.",
+    "tatoeba": 486991
+   },
+   {
+    "hz": "你会说英语吗？",
+    "en": "Do you speak English?"
+   },
+   {
+    "hz": "咖啡不太好喝。",
+    "en": "The coffee isn't very good."
+   },
+   {
+    "hz": "认识你我很高兴。",
+    "en": "I'm glad to know you."
+   }
+  ],
+  "story": {
+   "id": "wk1223",
+   "title": "三碗面条",
+   "lines": [
+    [
+     "中午十二点，很多人来饭店吃午饭。",
+     "At twelve noon, many people come to the restaurant for lunch."
+    ],
+    [
+     "小文很忙，可是她很喜欢中午的工作。",
+     "Xiao Wen is very busy, but she likes the work at noon a lot."
+    ],
+    [
+     "今天马克和马腾也来了，因为他们下课了。",
+     "Today Mark and Mǎ Téng come too, because their class is over."
+    ],
+    [
+     "马克说：“我很饿！我想吃面条。”",
+     "Mark says: \"I am very hungry! I want to eat noodles.\""
+    ],
+    [
+     "小文问：“你要几碗面条？”",
+     "Xiao Wen asks: \"How many bowls of noodles do you want?\""
+    ],
+    [
+     "马克看马腾，然后说：“三碗！”",
+     "Mark looks at Mǎ Téng and then says: \"Three bowls!\""
+    ],
+    [
+     "马腾说：“我不饿，我要一杯茶。”",
+     "Mǎ Téng says: \"I am not hungry, I want a cup of tea.\""
+    ],
+    [
+     "小文问马克：“三碗都是你的吗？”",
+     "Xiao Wen asks Mark: \"Are all three bowls for you?\""
+    ],
+    [
+     "马克说：“对！因为我没吃早饭，所以现在非常饿。”",
+     "Mark says: \"Right! Because I did not eat breakfast, I am very hungry now.\""
+    ],
+    [
+     "马克吃了两碗面条，然后他不饿了。",
+     "Mark eats two bowls of noodles, and then he is not hungry any more."
+    ],
+    [
+     "马克看马腾，问：“你现在饿吗？这碗给你！”",
+     "Mark looks at Mǎ Téng and asks: \"Are you hungry now? This bowl is for you!\""
+    ],
+    [
+     "马腾说：“谢谢！可是我的茶在哪儿？”",
+     "Mǎ Téng says: \"Thanks! But where is my tea?\""
+    ]
+   ],
+   "q": "马克要了几碗面条？",
+   "a": "他要了三碗面条。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 395,
+  "bytes": 3159309
+ },
+ {
+  "n": 3,
+  "date": "2026-12-25",
+  "file": "listen-003.mp3",
+  "title": "Listening 3: Off work",
+  "sentences": [
+   {
+    "hz": "你有孩子吗？",
+    "en": "Do you have children?"
+   },
+   {
+    "hz": "你们要咖啡吗？",
+    "en": "Do you (all) want coffee?"
+   },
+   {
+    "hz": "他是我的同事。",
+    "en": "He's my colleague."
+   },
+   {
+    "hz": "这个饭店的菜很好吃。",
+    "en": "The food at this restaurant is delicious."
+   }
+  ],
+  "story": {
+   "id": "wk1224",
+   "title": "下班了",
+   "lines": [
+    [
+     "下午五点，小文下班了。",
+     "At five in the afternoon, Xiao Wen finishes work."
+    ],
+    [
+     "她很累，因为今天饭店的人太多了。",
+     "She is very tired, because there were too many people at the restaurant today."
+    ],
+    [
+     "她想回家，可是老板问：“你明天早上六点来，可以吗？”",
+     "She wants to go home, but the boss asks: \"Can you come at six tomorrow morning?\""
+    ],
+    [
+     "小文说：“六点？太早了！我六点还在睡觉。”",
+     "Xiao Wen says: \"Six? Too early! At six I am still asleep.\""
+    ],
+    [
+     "老板说：“那七点，好吗？”",
+     "The boss says: \"Seven then, all right?\""
+    ],
+    [
+     "小文说：“好。老板再见！”",
+     "Xiao Wen says: \"Fine. Goodbye, boss!\""
+    ],
+    [
+     "六点，小文回家了。妈妈已经在家了。",
+     "At six Xiao Wen comes home. Her mum is already home."
+    ],
+    [
+     "高老师问：“你累吗？你想吃什么？”",
+     "Teacher Gāo asks: \"Are you tired? What do you want to eat?\""
+    ],
+    [
+     "小文说：“我很累，也很饿。可是我不想吃面条！”",
+     "Xiao Wen says: \"I am very tired and very hungry too. But I do not want noodles!\""
+    ],
+    [
+     "高老师说：“为什么？我已经买了面条……”",
+     "Teacher Gāo says: \"Why? I have already bought noodles…\""
+    ],
+    [
+     "小文说：“因为今天我在饭店看了五十碗面条！”",
+     "Xiao Wen says: \"Because I saw fifty bowls of noodles at the restaurant today!\""
+    ],
+    [
+     "高老师说：“好，那我们吃饺子。面条给猫。”",
+     "Teacher Gāo says: \"Fine, then we eat dumplings. The noodles are for the cat.\""
+    ]
+   ],
+   "q": "谁已经买了面条？",
+   "a": "高老师已经买了面条。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 409,
+  "bytes": 3271423
+ },
+ {
+  "n": 4,
+  "date": "2026-12-26",
+  "file": "listen-004.mp3",
+  "title": "Listening 4: Who cooks?",
+  "sentences": [
+   {
+    "hz": "我想要果汁。",
+    "en": "I would like fruit juice.",
+    "tatoeba": 5548508
+   },
+   {
+    "hz": "我有一个问题。",
+    "en": "I have a question."
+   },
+   {
+    "hz": "她每天用电脑工作。",
+    "en": "She works on a computer every day."
+   },
+   {
+    "hz": "我们班有十多个学生。",
+    "en": "Our class has more than ten students.",
+    "tatoeba": 3378109
+   }
+  ],
+  "story": {
+   "id": "wk1225",
+   "title": "谁做饭？",
+   "lines": [
+    [
+     "晚上六点半，小文和妈妈都回家了。",
+     "At half past six in the evening, Xiao Wen and her mum are both home."
+    ],
+    [
+     "高老师说：“我今天很累。小文，你能做饭吗？”",
+     "Teacher Gāo says: \"I am very tired today. Xiao Wen, can you cook?\""
+    ],
+    [
+     "小文说：“我也累！我在饭店工作，每天都看人做饭。”",
+     "Xiao Wen says: \"I am tired too! I work in a restaurant and watch people cook every day.\""
+    ],
+    [
+     "高老师说：“所以你做饭很好，对吗？”",
+     "Teacher Gāo says: \"So you cook very well, right?\""
+    ],
+    [
+     "小文说：“不！老板做饭，我不做饭。我只会写菜的名字。”",
+     "Xiao Wen says: \"No! The boss cooks, I do not. I can only write the names of the dishes.\""
+    ],
+    [
+     "高老师说：“好，那我做饭，你看电视。”",
+     "Teacher Gāo says: \"Fine, then I cook and you watch television.\""
+    ],
+    [
+     "小文看电视，猫也看电视。",
+     "Xiao Wen watches television, and the cat watches too."
+    ],
+    [
+     "七点半，高老师问：“你们能来吃晚饭吗？”",
+     "At half past seven Teacher Gāo asks: \"Can you two come and eat dinner?\""
+    ],
+    [
+     "可是小文没回答，因为她已经睡觉了。",
+     "But Xiao Wen does not answer, because she is already asleep."
+    ],
+    [
+     "高老师看猫，说：“那我们两个吃晚饭。”",
+     "Teacher Gāo looks at the cat and says: \"Then the two of us eat dinner.\""
+    ],
+    [
+     "猫很高兴，因为今天的晚饭是鸡。",
+     "The cat is very happy, because tonight's dinner is chicken."
+    ]
+   ],
+   "q": "小文为什么没回答？",
+   "a": "因为她已经睡觉了。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 405,
+  "bytes": 3237825
+ },
+ {
+  "n": 5,
+  "date": "2026-12-27",
+  "file": "listen-005.mp3",
+  "title": "Listening 5: A day off",
+  "sentences": [
+   {
+    "hz": "晚上不可以。",
+    "en": "The evening doesn't work."
+   },
+   {
+    "hz": "咖啡要牛奶吗？",
+    "en": "Milk in your coffee?"
+   },
+   {
+    "hz": "我有一个中国朋友。",
+    "en": "I have a Chinese friend."
+   },
+   {
+    "hz": "我们班有二十多个学生。",
+    "en": "Our class has more than twenty students.",
+    "tatoeba": 3378107
+   }
+  ],
+  "story": {
+   "id": "wk1226",
+   "title": "今天休息",
+   "lines": [
+    [
+     "今天小文不上班，她休息。",
+     "Today Xiao Wen does not go to work. She has the day off."
+    ],
+    [
+     "昨天她说：“明天我十点起床！”",
+     "Yesterday she said: \"Tomorrow I get up at ten!\""
+    ],
+    [
+     "可是六点半，猫已经想吃早饭了。",
+     "But at half past six the cat already wants breakfast."
+    ],
+    [
+     "小文说：“猫，今天我休息，你也休息，好吗？”",
+     "Xiao Wen says: \"Cat, today I rest and you rest too, all right?\""
+    ],
+    [
+     "可是猫不想休息，因为它饿了。",
+     "But the cat does not want to rest, because it is hungry."
+    ],
+    [
+     "七点，小文起床了，给猫早饭，然后她想再睡觉。",
+     "At seven Xiao Wen gets up and gives the cat breakfast, and then she wants to sleep again."
+    ],
+    [
+     "八点，丽丽来了。丽丽是小文的朋友。",
+     "At eight Lìli comes. Lìli is Xiao Wen's friend."
+    ],
+    [
+     "丽丽问：“你今天有时间吗？我们去喝咖啡，好吗？”",
+     "Lìli asks: \"Do you have time today? Shall we go for coffee?\""
+    ],
+    [
+     "小文说：“我有时间，可是我很累，因为昨天饭店的人太多了。”",
+     "Xiao Wen says: \"I have time, but I am very tired, because there were too many people at the restaurant yesterday.\""
+    ],
+    [
+     "丽丽说：“那我们在你家喝咖啡。你休息，我去买蛋糕。”",
+     "Lìli says: \"Then we have coffee at your place. You rest, I go and buy cake.\""
+    ],
+    [
+     "丽丽去买蛋糕，然后小文睡觉了。",
+     "Lìli goes to buy cake, and then Xiao Wen falls asleep."
+    ],
+    [
+     "九点，丽丽回来了。她和猫一起吃了蛋糕。",
+     "At nine Lìli comes back. She and the cat eat the cake together."
+    ]
+   ],
+   "q": "丽丽去买什么？",
+   "a": "她去买蛋糕。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 424,
+  "bytes": 3396608
+ },
+ {
+  "n": 6,
+  "date": "2026-12-28",
+  "file": "listen-006.mp3",
+  "title": "Listening 6: From morning to night",
+  "sentences": [
+   {
+    "hz": "你喜欢喝茶吗？",
+    "en": "Do you like drinking tea?"
+   },
+   {
+    "hz": "这是你的杯子吗？",
+    "en": "Is this your cup?"
+   },
+   {
+    "hz": "她的猫非常可爱。",
+    "en": "Her cat is really cute."
+   },
+   {
+    "hz": "我点了咖啡和蛋糕。",
+    "en": "I ordered coffee and cake."
+   }
+  ],
+  "story": {
+   "id": "wk1227",
+   "title": "从早上到晚上",
+   "lines": [
+    [
+     "马克来饭店吃午饭。今天人不多，所以小文有时间说话。",
+     "Mark comes to the restaurant for lunch. There are not many people today, so Xiao Wen has time to talk."
+    ],
+    [
+     "马克问：“你每天都工作吗？你累不累？”",
+     "Mark asks: \"Do you work every day? Are you tired?\""
+    ],
+    [
+     "小文说：“我从八点半到五点工作。”",
+     "Xiao Wen says: \"I work from half past eight to five.\""
+    ],
+    [
+     "马克问：“那你几点起床？”",
+     "Mark asks: \"So what time do you get up?\""
+    ],
+    [
+     "小文说：“我的猫六点半起床，所以我也六点半起床。”",
+     "Xiao Wen says: \"My cat gets up at half past six, so I get up at half past six too.\""
+    ],
+    [
+     "马克说：“我的狗也一样！它从早上到晚上都想吃饭。”",
+     "Mark says: \"My dog is the same! From morning to night it wants to eat.\""
+    ],
+    [
+     "小文说：“下班了我回家，吃晚饭，洗澡，看电视，然后十点睡觉。”",
+     "Xiao Wen says: \"After work I go home, eat dinner, take a shower, watch television, and then I sleep at ten.\""
+    ],
+    [
+     "马克问：“猫呢？它在哪儿睡觉？”",
+     "Mark asks: \"And the cat? Where does it sleep?\""
+    ],
+    [
+     "小文说：“在我的床上。它自己的床很好，可是它不喜欢。”",
+     "Xiao Wen says: \"On my bed. Its own bed is very nice, but it does not like it.\""
+    ],
+    [
+     "马克说：“我的狗也在我的床上睡觉。它很大，所以我在它的小床上睡觉！”",
+     "Mark says: \"My dog sleeps on my bed too. It is very big, so I sleep in its little bed!\""
+    ],
+    [
+     "小文说：“马克，你很可爱。你的面条来了！”",
+     "Xiao Wen says: \"Mark, you are sweet. Here are your noodles!\""
+    ]
+   ],
+   "q": "小文从几点到几点工作？",
+   "a": "她从八点半到五点工作。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 439,
+  "bytes": 3510284
+ }
+]
