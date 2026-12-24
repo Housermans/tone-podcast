@@ -815,5 +815,556 @@
   "title": "Tones 9: di",
   "seconds": 396,
   "bytes": 3170997
+ },
+ {
+  "n": 10,
+  "date": "2026-12-26",
+  "file": "tone-010.mp3",
+  "sounds": [
+   {
+    "base": "zhu",
+    "words": [
+     {
+      "hz": "诸位",
+      "py": "zhū wèi",
+      "en": "everyone",
+      "tone": 1,
+      "t2": 4
+     },
+     {
+      "hz": "主人",
+      "py": "zhǔ rén",
+      "en": "master",
+      "tone": 3,
+      "t2": 2
+     },
+     {
+      "hz": "主要",
+      "py": "zhǔ yào",
+      "en": "main",
+      "tone": 3,
+      "t2": 4
+     },
+     {
+      "hz": "住房",
+      "py": "zhù fáng",
+      "en": "housing",
+      "tone": 4,
+      "t2": 2
+     }
+    ]
+   }
+  ],
+  "story": {
+   "id": 8,
+   "title": "Too much coffee",
+   "zh": "马克在医院。医生问：“你怎么样？”马克说：“我很累。我晚上不睡觉。”医生问：“为什么？”马克说：“因为我每天喝很多咖啡。”医生问：“你为什么喝很多咖啡？”马克说：“因为我很累！”",
+   "lines": [
+    "马克在医院。医生问：“你怎么样？”",
+    "马克说：“我很累。我晚上不睡觉。”",
+    "医生问：“为什么？”",
+    "马克说：“因为我每天喝很多咖啡。”",
+    "医生问：“你为什么喝很多咖啡？”",
+    "马克说：“因为我很累！”"
+   ],
+   "q": "马克每天喝什么？",
+   "a": "他每天喝很多咖啡。",
+   "en": "Mark is at the hospital. The doctor asks: \"How are you?\" Mark says: \"I am very tired. I don't sleep at night.\" The doctor asks: \"Why?\" Mark says: \"Because I drink a lot of coffee every day.\" The doctor asks: \"Why do you drink a lot of coffee?\" Mark says: \"Because I am very tired!\""
+  },
+  "keys": [
+   "title",
+   "sounds",
+   "tone",
+   "yousay",
+   "four",
+   "oncemore",
+   "words",
+   "same",
+   "same.no",
+   "same.yes",
+   "same.two",
+   "pairs",
+   "pairs.a",
+   "mix",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "bye"
+  ],
+  "title": "Tones 10: zhu",
+  "seconds": 482,
+  "bytes": 3859319
+ },
+ {
+  "n": 11,
+  "date": "2026-12-27",
+  "file": "tone-011.mp3",
+  "sounds": [
+   {
+    "base": "shu",
+    "words": [
+     {
+      "hz": "数字",
+      "py": "shù zì",
+      "en": "numeral",
+      "tone": 4,
+      "t2": 4
+     },
+     {
+      "hz": "属于",
+      "py": "shǔ yú",
+      "en": "to be classified as",
+      "tone": 3,
+      "t2": 2
+     },
+     {
+      "hz": "数量",
+      "py": "shù liàng",
+      "en": "amount",
+      "tone": 4,
+      "t2": 4
+     },
+     {
+      "hz": "暑假",
+      "py": "shǔ jià",
+      "en": "summer vacation",
+      "tone": 3,
+      "t2": 4
+     }
+    ]
+   }
+  ],
+  "story": {
+   "id": 9,
+   "title": "The new clothes",
+   "zh": "姐姐买了很多衣服。妈妈问：“这些衣服多少钱？”姐姐说：“九十九块。”妈妈问：“你有钱吗？”姐姐说：“没有。这是爸爸的钱。”妈妈问：“爸爸知道吗？”姐姐说：“他还不知道。”",
+   "lines": [
+    "姐姐买了很多衣服。",
+    "妈妈问：“这些衣服多少钱？”",
+    "姐姐说：“九十九块。”",
+    "妈妈问：“你有钱吗？”",
+    "姐姐说：“没有。这是爸爸的钱。”",
+    "妈妈问：“爸爸知道吗？”",
+    "姐姐说：“他还不知道。”"
+   ],
+   "q": "姐姐买了什么？",
+   "a": "她买了很多衣服。",
+   "en": "Big sister bought a lot of clothes. Mum asks: \"How much were these clothes?\" Big sister says: \"Ninety-nine yuan.\" Mum asks: \"Do you have money?\" Big sister says: \"No. It is dad's money.\" Mum asks: \"Does dad know?\" Big sister says: \"He doesn't know yet.\""
+  },
+  "keys": [
+   "title",
+   "sounds",
+   "tone",
+   "yousay",
+   "four",
+   "oncemore",
+   "words",
+   "odd",
+   "odd.a",
+   "pairs",
+   "pairs.a",
+   "starts",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "bye"
+  ],
+  "title": "Tones 11: shu",
+  "seconds": 432,
+  "bytes": 3458807
+ },
+ {
+  "n": 12,
+  "date": "2026-12-28",
+  "file": "tone-012.mp3",
+  "sounds": [
+   {
+    "base": "shen",
+    "words": [
+     {
+      "hz": "审查",
+      "py": "shěn chá",
+      "en": "to examine",
+      "tone": 3,
+      "t2": 2
+     },
+     {
+      "hz": "身体",
+      "py": "shēn tǐ",
+      "en": "the body",
+      "tone": 1,
+      "t2": 3
+     },
+     {
+      "hz": "神话",
+      "py": "shén huà",
+      "en": "legend",
+      "tone": 2,
+      "t2": 4
+     },
+     {
+      "hz": "神秘",
+      "py": "shén mì",
+      "en": "mysterious",
+      "tone": 2,
+      "t2": 4
+     }
+    ]
+   }
+  ],
+  "story": {
+   "id": 10,
+   "title": "Time to get up",
+   "zh": "早上七点半，妈妈说：“起床！”哥哥说：“我不想去学校。”妈妈问：“为什么？”哥哥说：“学生们都不喜欢我。”妈妈说：“可是你要去。你是老师！”",
+   "lines": [
+    "早上七点半，妈妈说：“起床！”",
+    "哥哥说：“我不想去学校。”",
+    "妈妈问：“为什么？”",
+    "哥哥说：“学生们都不喜欢我。”",
+    "妈妈说：“可是你要去。你是老师！”"
+   ],
+   "q": "谁不想去学校？",
+   "a": "哥哥不想去学校。",
+   "en": "At half past seven in the morning mum says: \"Get up!\" Big brother says: \"I don't want to go to school.\" Mum asks: \"Why?\" Big brother says: \"The students all don't like me.\" Mum says: \"But you have to go. You are the teacher!\""
+  },
+  "keys": [
+   "title",
+   "sounds",
+   "tone",
+   "yousay",
+   "four",
+   "oncemore",
+   "words",
+   "which",
+   "pairs",
+   "pairs.a",
+   "mix",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "bye"
+  ],
+  "title": "Tones 12: shen",
+  "seconds": 400,
+  "bytes": 3201912
+ },
+ {
+  "n": 13,
+  "date": "2026-12-29",
+  "file": "tone-013.mp3",
+  "sounds": [
+   {
+    "base": "sheng",
+    "words": [
+     {
+      "hz": "省略",
+      "py": "shěng lüè",
+      "en": "to leave out",
+      "tone": 3,
+      "t2": 4
+     },
+     {
+      "hz": "绳子",
+      "py": "shéng zi",
+      "en": "cord",
+      "tone": 2,
+      "t2": 0
+     },
+     {
+      "hz": "胜利",
+      "py": "shèng lì",
+      "en": "victory",
+      "tone": 4,
+      "t2": 4
+     },
+     {
+      "hz": "生病",
+      "py": "shēng bìng",
+      "en": "to fall ill",
+      "tone": 1,
+      "t2": 4
+     }
+    ]
+   }
+  ],
+  "story": {
+   "id": 11,
+   "title": "Not hungry",
+   "zh": "爷爷和奶奶在饭店吃午饭。爷爷说：“我很饿。我要一碗面条。”奶奶说：“我不饿。我只喝茶。”面条来了。奶奶问：“我可以吃一点吗？”爷爷说：“可以。”然后爷爷问：“我的面条在哪儿？”奶奶说：“谢谢你，面条很好吃！”",
+   "lines": [
+    "爷爷和奶奶在饭店吃午饭。",
+    "爷爷说：“我很饿。我要一碗面条。”",
+    "奶奶说：“我不饿。我只喝茶。”",
+    "面条来了。奶奶问：“我可以吃一点吗？”",
+    "爷爷说：“可以。”",
+    "然后爷爷问：“我的面条在哪儿？”",
+    "奶奶说：“谢谢你，面条很好吃！”"
+   ],
+   "q": "爷爷要什么？",
+   "a": "他要一碗面条。",
+   "en": "Grandpa and grandma are having lunch in a restaurant. Grandpa says: \"I am very hungry. I want a bowl of noodles.\" Grandma says: \"I am not hungry. I'll just drink tea.\" The noodles come. Grandma asks: \"Can I eat a little?\" Grandpa says: \"You can.\" Then grandpa asks: \"Where are my noodles?\" Grandma says: \"Thank you, the noodles were delicious!\""
+  },
+  "keys": [
+   "title",
+   "sounds",
+   "tone",
+   "yousay",
+   "four",
+   "oncemore",
+   "words",
+   "same",
+   "same.yes",
+   "same.no",
+   "same.two",
+   "pairs",
+   "pairs.a",
+   "starts",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "bye"
+  ],
+  "title": "Tones 13: sheng",
+  "seconds": 454,
+  "bytes": 3630649
+ },
+ {
+  "n": 14,
+  "date": "2026-12-30",
+  "file": "tone-014.mp3",
+  "sounds": [
+   {
+    "base": "qian",
+    "words": [
+     {
+      "hz": "前边",
+      "py": "qián bian",
+      "en": "front",
+      "tone": 2,
+      "t2": 0
+     },
+     {
+      "hz": "千克",
+      "py": "qiān kè",
+      "en": "kilogram",
+      "tone": 1,
+      "t2": 4
+     },
+     {
+      "hz": "前天",
+      "py": "qián tiān",
+      "en": "the day before yesterday",
+      "tone": 2,
+      "t2": 1
+     },
+     {
+      "hz": "千万",
+      "py": "qiān wàn",
+      "en": "ten million",
+      "tone": 1,
+      "t2": 4
+     }
+    ]
+   }
+  ],
+  "story": {
+   "id": 12,
+   "title": "The clever dog",
+   "zh": "弟弟说：“我的狗很聪明。它会说话！”妹妹说：“不对，狗不会说话。”妹妹问狗：“你叫什么名字？”狗没有回答。弟弟说：“它听不懂中文。它只会说英语。”",
+   "lines": [
+    "弟弟说：“我的狗很聪明。它会说话！”",
+    "妹妹说：“不对，狗不会说话。”",
+    "妹妹问狗：“你叫什么名字？”",
+    "狗没有回答。",
+    "弟弟说：“它听不懂中文。它只会说英语。”"
+   ],
+   "q": "狗回答了吗？",
+   "a": "没有。狗没有回答。",
+   "en": "Little brother says: \"My dog is very clever. It can talk!\" Little sister says: \"That's not right, dogs can't talk.\" Little sister asks the dog: \"What is your name?\" The dog does not answer. Little brother says: \"It doesn't understand Chinese. It can only speak English.\""
+  },
+  "keys": [
+   "title",
+   "sounds",
+   "tone",
+   "yousay",
+   "four",
+   "oncemore",
+   "words",
+   "odd",
+   "odd.a",
+   "pairs",
+   "pairs.a",
+   "mix",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "bye"
+  ],
+  "title": "Tones 14: qian",
+  "seconds": 430,
+  "bytes": 3440376
+ },
+ {
+  "n": 15,
+  "date": "2026-12-31",
+  "file": "tone-015.mp3",
+  "sounds": [
+   {
+    "base": "xian",
+    "words": [
+     {
+      "hz": "先进",
+      "py": "xiān jìn",
+      "en": "advanced",
+      "tone": 1,
+      "t2": 4
+     },
+     {
+      "hz": "衔接",
+      "py": "xián jiē",
+      "en": "to link up",
+      "tone": 2,
+      "t2": 1
+     },
+     {
+      "hz": "现场",
+      "py": "xiàn chǎng",
+      "en": "the scene",
+      "tone": 4,
+      "t2": 3
+     },
+     {
+      "hz": "鲜花",
+      "py": "xiān huā",
+      "en": "flower",
+      "tone": 1,
+      "t2": 1
+     }
+    ]
+   }
+  ],
+  "story": {
+   "id": 13,
+   "title": "See you at three",
+   "zh": "丽丽说：“我们下午三点见，好吗？”马克说：“好，下午见！”马克四点来了。丽丽问：“现在四点了！为什么？”马克说：“对不起！我的狗在我的衣服上睡觉。”丽丽问：“然后呢？”马克说：“然后我也睡觉了。”",
+   "lines": [
+    "丽丽说：“我们下午三点见，好吗？”",
+    "马克说：“好，下午见！”",
+    "马克四点来了。",
+    "丽丽问：“现在四点了！为什么？”",
+    "马克说：“对不起！我的狗在我的衣服上睡觉。”",
+    "丽丽问：“然后呢？”",
+    "马克说：“然后我也睡觉了。”"
+   ],
+   "q": "现在几点了？",
+   "a": "现在四点了。",
+   "en": "Lili says: \"Let's meet at three this afternoon, OK?\" Mark says: \"OK, see you this afternoon!\" Mark comes at four. Lili asks: \"It is four o'clock now! Why?\" Mark says: \"Sorry! My dog was sleeping on my clothes.\" Lili asks: \"And then?\" Mark says: \"Then I went to sleep too.\""
+  },
+  "keys": [
+   "title",
+   "sounds",
+   "tone",
+   "yousay",
+   "four",
+   "oncemore",
+   "words",
+   "which",
+   "pairs",
+   "pairs.a",
+   "starts",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "bye"
+  ],
+  "title": "Tones 15: xian",
+  "seconds": 414,
+  "bytes": 3314424
+ },
+ {
+  "n": 16,
+  "date": "2027-01-01",
+  "file": "tone-016.mp3",
+  "sounds": [
+   {
+    "base": "xi",
+    "words": [
+     {
+      "hz": "喜爱",
+      "py": "xǐ ài",
+      "en": "to like",
+      "tone": 3,
+      "t2": 4
+     },
+     {
+      "hz": "习惯",
+      "py": "xí guàn",
+      "en": "habit",
+      "tone": 2,
+      "t2": 4
+     },
+     {
+      "hz": "系列",
+      "py": "xì liè",
+      "en": "series",
+      "tone": 4,
+      "t2": 4
+     },
+     {
+      "hz": "西边",
+      "py": "xī biān",
+      "en": "west",
+      "tone": 1,
+      "t2": 1
+     }
+    ]
+   }
+  ],
+  "story": {
+   "id": 14,
+   "title": "The first day of the year",
+   "zh": "今天是一年的第一天。爸爸说：“我要每天早上六点起床！”妈妈说：“很好！可是现在已经是中午了。”爸爸说：“对，今天我很累。”妈妈问：“那明天呢？”爸爸说：“明天我也会很累。”",
+   "lines": [
+    "今天是一年的第一天。",
+    "爸爸说：“我要每天早上六点起床！”",
+    "妈妈说：“很好！可是现在已经是中午了。”",
+    "爸爸说：“对，今天我很累。”",
+    "妈妈问：“那明天呢？”",
+    "爸爸说：“明天我也会很累。”"
+   ],
+   "q": "爸爸想几点起床？",
+   "a": "他想早上六点起床。",
+   "en": "Today is the first day of the year. Dad says: \"I am going to get up at six every morning!\" Mum says: \"Very good! But it is already noon now.\" Dad says: \"Right, today I am very tired.\" Mum asks: \"And tomorrow?\" Dad says: \"Tomorrow I will be very tired too.\""
+  },
+  "keys": [
+   "title",
+   "sounds",
+   "tone",
+   "yousay",
+   "four",
+   "oncemore",
+   "words",
+   "same",
+   "same.no",
+   "same.yes",
+   "same.two",
+   "pairs",
+   "pairs.a",
+   "mix",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "bye"
+  ],
+  "title": "Tones 16: xi",
+  "seconds": 458,
+  "bytes": 3664630
  }
 ]
