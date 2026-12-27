@@ -548,5 +548,684 @@
   ],
   "seconds": 439,
   "bytes": 3510284
+ },
+ {
+  "n": 7,
+  "date": "2026-12-29",
+  "file": "listen-007.mp3",
+  "title": "Listening 7: Da Ming looks for the restaurant",
+  "sentences": [
+   {
+    "hz": "我们九点上课。",
+    "en": "Our class starts at nine."
+   },
+   {
+    "hz": "请给我一碗面条。",
+    "en": "Please give me a bowl of noodles."
+   },
+   {
+    "hz": "我喜欢听中文故事。",
+    "en": "I like listening to stories in Chinese."
+   },
+   {
+    "hz": "七月和八月人很多。",
+    "en": "It's crowded in July and August."
+   }
+  ],
+  "story": {
+   "id": "wk1228",
+   "title": "大明找饭店",
+   "lines": [
+    [
+     "大明是小文的同事。今天是他第一天上班。",
+     "Da Ming is Xiao Wen's colleague. Today is his first day at work."
+    ],
+    [
+     "他昨天来了，所以还不认识路。",
+     "He arrived yesterday, so he does not know the way yet."
+    ],
+    [
+     "早上八点，他去找饭店，可是路太多了。",
+     "At eight in the morning he goes to look for the restaurant, but there are too many roads."
+    ],
+    [
+     "他走了很久，可是没找到饭店。",
+     "He walks for a long time, but he does not find the restaurant."
+    ],
+    [
+     "大明问一个爷爷：“请问，饭店在哪儿？远不远？”",
+     "Da Ming asks an old man: \"Excuse me, where is the restaurant? Is it far?\""
+    ],
+    [
+     "爷爷说：“不远。可是我也在找，我在找我的猫。”",
+     "The old man says: \"Not far. But I am looking too: I am looking for my cat.\""
+    ],
+    [
+     "大明说：“那我们一起走，一起找，好吗？”",
+     "Da Ming says: \"Then let us walk together and look together, all right?\""
+    ],
+    [
+     "他们走了很多路。大明很累，可是爷爷不累。",
+     "They walk a long way. Da Ming is very tired, but the old man is not."
+    ],
+    [
+     "九点，他们找到了饭店。小文问：“大明，你去哪儿了？”",
+     "At nine they find the restaurant. Xiao Wen asks: \"Da Ming, where have you been?\""
+    ],
+    [
+     "大明说：“我在找你们！饭店太远了！”",
+     "Da Ming says: \"I was looking for you! The restaurant is too far!\""
+    ],
+    [
+     "小文说：“不远！你看，猫也找到了。”",
+     "Xiao Wen says: \"It is not far! Look, a cat found it too.\""
+    ],
+    [
+     "爷爷说：“那是我的猫！它在吃你们的鸡！”",
+     "The old man says: \"That is my cat! It is eating your chicken!\""
+    ]
+   ],
+   "q": "猫为什么去饭店？",
+   "a": "因为它想吃鸡。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 430,
+  "bytes": 3438295
+ },
+ {
+  "n": 8,
+  "date": "2026-12-30",
+  "file": "listen-008.mp3",
+  "title": "Listening 8: Left or right?",
+  "sentences": [
+   {
+    "hz": "你有时间吗？",
+    "en": "Do you have time?"
+   },
+   {
+    "hz": "现在八点半。",
+    "en": "It's half past eight."
+   },
+   {
+    "hz": "我十二岁了。",
+    "en": "I'm twelve.",
+    "tatoeba": 9959852
+   },
+   {
+    "hz": "教室里有二十个学生。",
+    "en": "There are twenty students in the classroom."
+   }
+  ],
+  "story": {
+   "id": "wk1229",
+   "title": "左边还是右边？",
+   "lines": [
+    [
+     "昨天大明找了很久，所以今天小文给他写了路。",
+     "Yesterday Da Ming searched for a long time, so today Xiao Wen has written down the way for him."
+    ],
+    [
+     "小文写：“从你家走到学校，然后去左边，饭店就在前面。”",
+     "Xiao Wen writes: \"Walk from your home to the school, then go left. The restaurant is right in front of you.\""
+    ],
+    [
+     "大明走到了学校，可是他在想：“左边还是右边？”",
+     "Da Ming has walked to the school, but he is thinking: \"Left or right?\""
+    ],
+    [
+     "左边有一个医院，右边有一个咖啡店。",
+     "On the left there is a hospital, on the right there is a coffee shop."
+    ],
+    [
+     "大明很喜欢咖啡，所以他就去了右边。",
+     "Da Ming likes coffee a lot, so he simply goes right."
+    ],
+    [
+     "丽丽也在咖啡店。大明问丽丽：“请问，饭店在前面吗？”",
+     "Lìli is in the coffee shop too. Da Ming asks Lìli: \"Excuse me, is the restaurant ahead?\""
+    ],
+    [
+     "丽丽说：“不对，饭店在左边，就在医院的前面。你是大明吗？”",
+     "Lìli says: \"No, the restaurant is on the left, right in front of the hospital. Are you Da Ming?\""
+    ],
+    [
+     "大明问：“对！你怎么知道我的名字？”",
+     "Da Ming asks: \"Yes! How do you know my name?\""
+    ],
+    [
+     "丽丽说：“小文是我的朋友。她说她的同事每天都在找路！”",
+     "Lìli says: \"Xiao Wen is my friend. She says her colleague is looking for the way every day!\""
+    ],
+    [
+     "大明买了两杯咖啡，然后他就走了。",
+     "Da Ming buys two cups of coffee, and then he leaves."
+    ],
+    [
+     "八点半，他到了饭店。老板问：“你现在认识路了吗？”",
+     "At half past eight he reaches the restaurant. The boss asks: \"Do you know the way now?\""
+    ],
+    [
+     "大明说：“认识了！饭店在左边，咖啡店在右边。”",
+     "Da Ming says: \"I do! The restaurant is on the left, the coffee shop is on the right.\""
+    ],
+    [
+     "老板说：“非常好！那你每天去右边，给我买咖啡！”",
+     "The boss says: \"Very good! Then go right every day and buy me coffee!\""
+    ]
+   ],
+   "q": "大明为什么去了右边？",
+   "a": "因为他喜欢咖啡。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 482,
+  "bytes": 3854149
+ },
+ {
+  "n": 9,
+  "date": "2026-12-31",
+  "file": "listen-009.mp3",
+  "title": "Listening 9: Waiting for the bus",
+  "sentences": [
+   {
+    "hz": "我喜欢听他说话。",
+    "en": "I like listening to him talk."
+   },
+   {
+    "hz": "他们有很多朋友。",
+    "en": "They have many friends.",
+    "tatoeba": 8866915
+   },
+   {
+    "hz": "老师点蛋糕，我点咖啡。",
+    "en": "The teacher orders cake, I order coffee."
+   },
+   {
+    "hz": "汉字很难，但是很有意思。",
+    "en": "Characters are hard, but fascinating."
+   }
+  ],
+  "story": {
+   "id": "wk1230",
+   "title": "等车",
+   "lines": [
+    [
+     "今天大明休息，他想去小文家吃晚饭。",
+     "Today Da Ming has the day off. He wants to have dinner at Xiao Wen's home."
+    ],
+    [
+     "小文的家很远，走路太累了，所以他坐公共汽车去。",
+     "Xiao Wen's home is far and walking is too tiring, so he goes by bus."
+    ],
+    [
+     "昨天小文说：“你坐四路车，二十分钟就到了。”",
+     "Yesterday Xiao Wen said: \"Take bus number four, and you are there in just twenty minutes.\""
+    ],
+    [
+     "大明在路的左边等车。爷爷和他的猫也来了。",
+     "Da Ming waits for the bus on the left side of the road. The old man and his cat come too."
+    ],
+    [
+     "他们等了十分钟，可是四路车没来。",
+     "They wait for ten minutes, but bus number four does not come."
+    ],
+    [
+     "大明问：“爷爷，您等几路车？”",
+     "Da Ming asks: \"Sir, which bus are you waiting for?\""
+    ],
+    [
+     "爷爷说：“我不等车。我的猫喜欢看公共汽车，所以我们每天都来。”",
+     "The old man says: \"I am not waiting for a bus. My cat likes to watch the buses, so we come every day.\""
+    ],
+    [
+     "大明问：“那您知道四路车几点来吗？”",
+     "Da Ming asks: \"Then do you know what time bus number four comes?\""
+    ],
+    [
+     "爷爷说：“四路车在右边。你看，它来了！”",
+     "The old man says: \"Bus number four is on the right side. Look, here it comes!\""
+    ],
+    [
+     "大明去了右边，可是车已经走了，所以他还要等三十分钟。",
+     "Da Ming goes to the right side, but the bus has already left, so he has to wait another thirty minutes."
+    ],
+    [
+     "七点半，他到了。小文说：“你太慢了，我们都吃了！”",
+     "At half past seven he arrives. Xiao Wen says: \"You are too slow, we have all eaten!\""
+    ],
+    [
+     "高老师说：“没关系，猫还在等你。它想吃你的晚饭！”",
+     "Teacher Gāo says: \"Never mind, the cat is still waiting for you. It wants to eat your dinner!\""
+    ]
+   ],
+   "q": "大明等几路车？",
+   "a": "他等四路车。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 449,
+  "bytes": 3589578
+ },
+ {
+  "n": 10,
+  "date": "2027-01-01",
+  "file": "listen-010.mp3",
+  "title": "Listening 10: The wrong train",
+  "sentences": [
+   {
+    "hz": "她在喝苹果汁。",
+    "en": "She's drinking apple juice.",
+    "tatoeba": 2777869
+   },
+   {
+    "hz": "他是我的同学。",
+    "en": "He is my classmate."
+   },
+   {
+    "hz": "你知道她的名字吗？",
+    "en": "Do you know her name?"
+   },
+   {
+    "hz": "我每天练习说中文。",
+    "en": "I practise speaking Chinese every day."
+   }
+  ],
+  "story": {
+   "id": "wk1231",
+   "title": "坐错了",
+   "lines": [
+    [
+     "今天大明和马克想去吃披萨，可是那个饭店很远。",
+     "Today Da Ming and Mark want to go and eat pizza, but that restaurant is far away."
+    ],
+    [
+     "马克说：“等公共汽车太慢了，我们坐地铁吧！”",
+     "Mark says: \"Waiting for the bus is too slow, let us take the metro!\""
+    ],
+    [
+     "大明说：“好吧，可是我不会买票。”",
+     "Da Ming says: \"All right, but I do not know how to buy a ticket.\""
+    ],
+    [
+     "马克说：“我会！你看，一个人的票是三块钱。”",
+     "Mark says: \"I do! Look, a ticket for one person is three yuan.\""
+    ],
+    [
+     "他们买了票，等了两分钟，地铁就来了。",
+     "They buy tickets, wait for two minutes, and the metro is already there."
+    ],
+    [
+     "马克说：“十分钟就到。我认识路，没问题！”",
+     "Mark says: \"We will be there in just ten minutes. I know the way, no problem!\""
+    ],
+    [
+     "可是三十分钟了，他们还在地铁里。",
+     "But thirty minutes have passed, and they are still in the metro."
+    ],
+    [
+     "大明问：“马克，我们坐错了吧？”",
+     "Da Ming asks: \"Mark, we took the wrong one, didn't we?\""
+    ],
+    [
+     "大明问了一个学生，学生说他们坐错了。",
+     "Da Ming asks a student, and the student says they took the wrong one."
+    ],
+    [
+     "马克说：“对不起，是我错了。我们再买票吧。”",
+     "Mark says: \"Sorry, I was wrong. Let us buy tickets again.\""
+    ],
+    [
+     "大明很高兴，他说：“没关系！不认识路的人很多，你也是！”",
+     "Da Ming is very happy. He says: \"Never mind! There are many people who do not know the way, and you are one too!\""
+    ],
+    [
+     "下午三点，他们到了，可是披萨已经没有了。",
+     "At three in the afternoon they arrive, but there is no pizza left."
+    ],
+    [
+     "马克说：“那我们去小文的饭店吃面条吧。走路去！”",
+     "Mark says: \"Then let us go and eat noodles at Xiao Wen's restaurant. On foot!\""
+    ]
+   ],
+   "q": "他们为什么不坐公共汽车？",
+   "a": "因为等公共汽车太慢了。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 446,
+  "bytes": 3572103
+ },
+ {
+  "n": 11,
+  "date": "2027-01-02",
+  "file": "listen-011.mp3",
+  "title": "Listening 11: A little faster!",
+  "sentences": [
+   {
+    "hz": "今天星期三。",
+    "en": "Today is Wednesday."
+   },
+   {
+    "hz": "我昨天没上班。",
+    "en": "I didn't work yesterday."
+   },
+   {
+    "hz": "你要咖啡还是蛋糕？",
+    "en": "Do you want coffee or cake?"
+   },
+   {
+    "hz": "这是我第一次见她。",
+    "en": "This is the first time I've met her."
+   }
+  ],
+  "story": {
+   "id": "wk0101",
+   "title": "快一点儿！",
+   "lines": [
+    [
+     "早上八点二十，大明起床了。太晚了！",
+     "At twenty past eight in the morning, Da Ming gets up. Too late!"
+    ],
+    [
+     "公共汽车太慢，他也不想再坐错地铁，所以他坐出租车去上班。",
+     "The bus is too slow, and he does not want to take the wrong metro again either, so he goes to work by taxi."
+    ],
+    [
+     "大明跟司机说：“您好！我去医院前面的饭店，请快一点儿！”",
+     "Da Ming says to the driver: \"Hello! I am going to the restaurant in front of the hospital. A little faster, please!\""
+    ],
+    [
+     "司机说：“没问题！你是学生吗？”",
+     "The driver says: \"No problem! Are you a student?\""
+    ],
+    [
+     "大明说：“不是，我在饭店工作。老板八点半就在等我！”",
+     "Da Ming says: \"No, I work at the restaurant. The boss is waiting for me at half past eight already!\""
+    ],
+    [
+     "司机问：“你们饭店有什么好吃的？面条怎么样？”",
+     "The driver asks: \"What good food does your restaurant have? How are the noodles?\""
+    ],
+    [
+     "大明说：“面条非常好吃。可是您开车太慢了！”",
+     "Da Ming says: \"The noodles are very good. But you drive too slowly!\""
+    ],
+    [
+     "司机说：“因为我喜欢跟人说话，所以我开车慢一点儿。”",
+     "The driver says: \"Because I like talking with people, I drive a little slower.\""
+    ],
+    [
+     "大明看前面。爷爷跟他的猫在前面走路。",
+     "Da Ming looks ahead. The old man is walking ahead with his cat."
+    ],
+    [
+     "大明说：“您看，他的猫很快，我们的车很慢！”",
+     "Da Ming says: \"Look, his cat is fast, and our car is slow!\""
+    ],
+    [
+     "八点五十，他们到了。老板很不高兴，问：“大明，现在几点了？”",
+     "At ten to nine they arrive. The boss is not happy at all and asks: \"Da Ming, what time is it now?\""
+    ],
+    [
+     "司机跟老板说：“老板好！我很饿，我要三碗面条！”",
+     "The driver says to the boss: \"Hello, boss! I am very hungry, I want three bowls of noodles!\""
+    ],
+    [
+     "老板高兴了，说：“大明，你明天也坐出租车吧！”",
+     "Now the boss is happy and says: \"Da Ming, take a taxi tomorrow too!\""
+    ]
+   ],
+   "q": "谁要了三碗面条？",
+   "a": "司机要了三碗面条。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 476,
+  "bytes": 3808840
+ },
+ {
+  "n": 12,
+  "date": "2027-01-03",
+  "file": "listen-012.mp3",
+  "title": "Listening 12: Grandma is coming",
+  "sentences": [
+   {
+    "hz": "小事，不用谢。",
+    "en": "It's a small thing, no need to thank me."
+   },
+   {
+    "hz": "请你听我说。",
+    "en": "Please listen to me."
+   },
+   {
+    "hz": "他们都不是美国人。",
+    "en": "None of them are American."
+   },
+   {
+    "hz": "这个女孩子在喝茶。",
+    "en": "The girl is drinking tea.",
+    "tatoeba": 1130853
+   }
+  ],
+  "story": {
+   "id": "wk0102",
+   "title": "奶奶来了",
+   "lines": [
+    [
+     "今天大明的奶奶坐火车来看他。",
+     "Today Da Ming's grandma comes by train to see him."
+    ],
+    [
+     "她的火车两点到，可是大明一点就去火车站了。",
+     "Her train arrives at two, but Da Ming goes to the railway station at one already."
+    ],
+    [
+     "大明告诉奶奶：“火车站很大，我在前面等您。”",
+     "Da Ming tells Grandma: \"The station is big. I will wait for you at the front.\""
+    ],
+    [
+     "今天他没坐错地铁，很快就到了火车站。",
+     "Today he does not take the wrong metro, and he is at the station very soon."
+    ],
+    [
+     "他等了很久，可是奶奶没来。",
+     "He waits for a long time, but Grandma does not come."
+    ],
+    [
+     "两点半，大明问一个出租车司机：“请问，两点的火车到了吗？”",
+     "At half past two Da Ming asks a taxi driver: \"Excuse me, has the two o'clock train arrived?\""
+    ],
+    [
+     "司机说：“已经到了！你在等谁？”",
+     "The driver says: \"It has already arrived! Who are you waiting for?\""
+    ],
+    [
+     "大明说：“我在等我奶奶。我告诉她，我在火车站前面。”",
+     "Da Ming says: \"I am waiting for my grandma. I told her that I am at the front of the station.\""
+    ],
+    [
+     "司机说：“你错了，这是火车站的后面！”",
+     "The driver says: \"You are wrong, this is the back of the station!\""
+    ],
+    [
+     "大明走到前面，可是奶奶已经走了。",
+     "Da Ming walks to the front, but Grandma has already left."
+    ],
+    [
+     "他回饭店找小文。奶奶就在饭店里，她在跟小文喝茶！",
+     "He goes back to the restaurant to find Xiao Wen. Grandma is right there in the restaurant, drinking tea with Xiao Wen!"
+    ],
+    [
+     "大明问：“奶奶，谁告诉您路了？”",
+     "Da Ming asks: \"Grandma, who told you the way?\""
+    ],
+    [
+     "奶奶说：“没人告诉我。我看到一只猫，就跟它走了！”",
+     "Grandma says: \"Nobody told me. I saw a cat, and I just followed it!\""
+    ]
+   ],
+   "q": "大明为什么没找到奶奶？",
+   "a": "因为他在火车站的后面等。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 444,
+  "bytes": 3554057
+ },
+ {
+  "n": 13,
+  "date": "2027-01-04",
+  "file": "listen-013.mp3",
+  "title": "Listening 13: Grandma knows the way",
+  "sentences": [
+   {
+    "hz": "店里人很多。",
+    "en": "The shop is crowded."
+   },
+   {
+    "hz": "我不能喝啤酒。",
+    "en": "I can't drink beer."
+   },
+   {
+    "hz": "一年有十二个月。",
+    "en": "A year has twelve months."
+   },
+   {
+    "hz": "他有两只猫，没有狗。",
+    "en": "He has two cats and no dog."
+   }
+  ],
+  "story": {
+   "id": "wk0103",
+   "title": "奶奶认识路",
+   "lines": [
+    [
+     "今天大明休息，他想跟奶奶去一个好地方喝茶。",
+     "Today Da Ming has the day off. He wants to go to a nice place with Grandma to drink tea."
+    ],
+    [
+     "他买了地图，所以他觉得今天没问题。",
+     "He has bought a map, so he thinks there is no problem today."
+    ],
+    [
+     "大明看地图，告诉奶奶：“那个地方很近，就在学校后面。我们走路去吧！”",
+     "Da Ming looks at the map and tells Grandma: \"That place is near, right behind the school. Let us walk there!\""
+    ],
+    [
+     "他们走了四十分钟，可是前面不是学校，是火车站。",
+     "They walk for forty minutes, but what is ahead is not the school, it is the railway station."
+    ],
+    [
+     "奶奶问：“这就是你的学校吗？真大！”",
+     "Grandma asks: \"So this is your school? It is really big!\""
+    ],
+    [
+     "大明说：“地图错了吧？”",
+     "Da Ming says: \"The map is wrong, isn't it?\""
+    ],
+    [
+     "奶奶看了地图，说：“地图没错，是你错了。我们要去左边，你去了右边。”",
+     "Grandma looks at the map and says: \"The map is not wrong, you are. We have to go left, and you went right.\""
+    ],
+    [
+     "大明说：“奶奶，您真聪明！您怎么会看地图？”",
+     "Da Ming says: \"Grandma, you are really clever! How come you can read a map?\""
+    ],
+    [
+     "奶奶说：“因为我是公共汽车司机！我开车开了三十年。”",
+     "Grandma says: \"Because I am a bus driver! I drove for thirty years.\""
+    ],
+    [
+     "大明问：“真的吗？那我为什么不认识路？”",
+     "Da Ming asks: \"Really? Then why do I not know the way?\""
+    ],
+    [
+     "奶奶说：“因为你在看地图，没看路。现在你跟我走！”",
+     "Grandma says: \"Because you are looking at the map and not at the road. Now follow me!\""
+    ],
+    [
+     "二十分钟以后，他们到了那个地方。爷爷和他的猫已经在喝茶了。",
+     "Twenty minutes later they reach the place. The old man and his cat are already having tea."
+    ],
+    [
+     "爷爷说：“你们也来了！这个地方真近，对吧？”",
+     "The old man says: \"You came too! This place is really near, isn't it?\""
+    ],
+    [
+     "奶奶说：“对，很近。可是跟大明走，就很远！”",
+     "Grandma says: \"Yes, very near. But when you walk with Da Ming, it is very far!\""
+    ]
+   ],
+   "q": "走了四十分钟，他们到了哪儿？",
+   "a": "他们到了火车站。"
+  },
+  "keys": [
+   "title",
+   "sentences",
+   "fast",
+   "story",
+   "story.q",
+   "story.a",
+   "story.en",
+   "story.fast",
+   "bye"
+  ],
+  "seconds": 499,
+  "bytes": 3992013
  }
 ]
