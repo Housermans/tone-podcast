@@ -1090,47 +1090,77 @@
     ]
    }
   ],
-  "story": {
-   "id": 11,
-   "title": "Not hungry",
-   "zh": "爷爷和奶奶在饭店吃午饭。爷爷说：“我很饿。我要一碗面条。”奶奶说：“我不饿。我只喝茶。”面条来了。奶奶问：“我可以吃一点吗？”爷爷说：“可以。”然后爷爷问：“我的面条在哪儿？”奶奶说：“谢谢你，面条很好吃！”",
-   "lines": [
-    "爷爷和奶奶在饭店吃午饭。",
-    "爷爷说：“我很饿。我要一碗面条。”",
-    "奶奶说：“我不饿。我只喝茶。”",
-    "面条来了。奶奶问：“我可以吃一点吗？”",
-    "爷爷说：“可以。”",
-    "然后爷爷问：“我的面条在哪儿？”",
-    "奶奶说：“谢谢你，面条很好吃！”"
+  "talk": {
+   "id": 1,
+   "title": "Mark's dog",
+   "who": "马克",
+   "scene": "Your friend Mark calls. His dog was up early.",
+   "turns": [
+    {
+     "hz": "你好！我今天很累。你呢？",
+     "en": "Hi! I'm very tired today. And you?",
+     "answers": [
+      {
+       "hz": "我也很累。",
+       "en": "I'm very tired too."
+      },
+      {
+       "hz": "我不累，我很好。",
+       "en": "I'm not tired, I'm fine."
+      }
+     ]
+    },
+    {
+     "hz": "我的狗五点起床。你几点起床？",
+     "en": "My dog gets up at five. What time do you get up?",
+     "answers": [
+      {
+       "hz": "我七点起床。",
+       "en": "I get up at seven."
+      },
+      {
+       "hz": "我今天八点起床。",
+       "en": "Today I got up at eight."
+      }
+     ]
+    },
+    {
+     "hz": "然后它吃了我的早饭！你早饭吃什么？",
+     "en": "Then it ate my breakfast! What do you have for breakfast?",
+     "answers": [
+      {
+       "hz": "我吃水果，喝咖啡。",
+       "en": "I have fruit and coffee."
+      },
+      {
+       "hz": "我不吃早饭。",
+       "en": "I don't have breakfast."
+      }
+     ]
+    },
+    {
+     "hz": "现在我很饿。我们一起吃早饭，好吗？",
+     "en": "Now I'm very hungry. Shall we have breakfast together?",
+     "answers": [
+      {
+       "hz": "好！你想吃什么？",
+       "en": "Yes! What would you like to eat?"
+      },
+      {
+       "hz": "不好意思，我今天很忙。",
+       "en": "Sorry, I'm very busy today."
+      }
+     ]
+    }
    ],
-   "q": "爷爷要什么？",
-   "a": "他要一碗面条。",
-   "en": "Grandpa and grandma are having lunch in a restaurant. Grandpa says: \"I am very hungry. I want a bowl of noodles.\" Grandma says: \"I am not hungry. I'll just drink tea.\" The noodles come. Grandma asks: \"Can I eat a little?\" Grandpa says: \"You can.\" Then grandpa asks: \"Where are my noodles?\" Grandma says: \"Thank you, the noodles were delicious!\""
+   "end": {
+    "hz": "没关系，狗也想吃。再见！",
+    "en": "Never mind, the dog wants to eat too. Bye!"
+   }
   },
-  "keys": [
-   "title",
-   "sounds",
-   "tone",
-   "yousay",
-   "four",
-   "oncemore",
-   "words",
-   "same",
-   "same.yes",
-   "same.no",
-   "same.two",
-   "pairs",
-   "pairs.a",
-   "starts",
-   "story",
-   "story.q",
-   "story.a",
-   "story.en",
-   "bye"
-  ],
   "title": "Tones 13: sheng",
-  "seconds": 454,
-  "bytes": 3630649
+  "seconds": 534,
+  "bytes": 4276345
  },
  {
   "n": 14,
@@ -1171,43 +1201,77 @@
     ]
    }
   ],
-  "story": {
-   "id": 12,
-   "title": "The clever dog",
-   "zh": "弟弟说：“我的狗很聪明。它会说话！”妹妹说：“不对，狗不会说话。”妹妹问狗：“你叫什么名字？”狗没有回答。弟弟说：“它听不懂中文。它只会说英语。”",
-   "lines": [
-    "弟弟说：“我的狗很聪明。它会说话！”",
-    "妹妹说：“不对，狗不会说话。”",
-    "妹妹问狗：“你叫什么名字？”",
-    "狗没有回答。",
-    "弟弟说：“它听不懂中文。它只会说英语。”"
+  "talk": {
+   "id": 2,
+   "title": "Dinner with Lili",
+   "who": "丽丽",
+   "scene": "Your friend Lili knows a good restaurant.",
+   "turns": [
+    {
+     "hz": "我知道一个很好的饭店。你喜欢吃什么？",
+     "en": "I know a very good restaurant. What do you like to eat?",
+     "answers": [
+      {
+       "hz": "我喜欢吃中国菜。",
+       "en": "I like Chinese food."
+      },
+      {
+       "hz": "我最喜欢吃面条。",
+       "en": "I like noodles best."
+      }
+     ]
+    },
+    {
+     "hz": "他们的饺子非常好吃！你想喝什么？",
+     "en": "Their dumplings are delicious! What would you like to drink?",
+     "answers": [
+      {
+       "hz": "我想喝茶。",
+       "en": "I'd like tea."
+      },
+      {
+       "hz": "我要啤酒，谢谢。",
+       "en": "A beer for me, thanks."
+      }
+     ]
+    },
+    {
+     "hz": "我六点下班。你晚上有时间吗？",
+     "en": "I finish work at six. Do you have time tonight?",
+     "answers": [
+      {
+       "hz": "有，我们七点见。",
+       "en": "Yes, see you at seven."
+      },
+      {
+       "hz": "今天没有时间，明天可以吗？",
+       "en": "I have no time today. Is tomorrow OK?"
+      }
+     ]
+    },
+    {
+     "hz": "好！可是我没有钱。你有钱吗？",
+     "en": "OK! But I have no money. Do you have money?",
+     "answers": [
+      {
+       "hz": "有，没关系。",
+       "en": "Yes, never mind."
+      },
+      {
+       "hz": "我也没有钱！",
+       "en": "I have no money either!"
+      }
+     ]
+    }
    ],
-   "q": "狗回答了吗？",
-   "a": "没有。狗没有回答。",
-   "en": "Little brother says: \"My dog is very clever. It can talk!\" Little sister says: \"That's not right, dogs can't talk.\" Little sister asks the dog: \"What is your name?\" The dog does not answer. Little brother says: \"It doesn't understand Chinese. It can only speak English.\""
+   "end": {
+    "hz": "没关系，饭店的老板是我的朋友！",
+    "en": "Never mind, the boss of the restaurant is my friend!"
+   }
   },
-  "keys": [
-   "title",
-   "sounds",
-   "tone",
-   "yousay",
-   "four",
-   "oncemore",
-   "words",
-   "odd",
-   "odd.a",
-   "pairs",
-   "pairs.a",
-   "mix",
-   "story",
-   "story.q",
-   "story.a",
-   "story.en",
-   "bye"
-  ],
   "title": "Tones 14: qian",
-  "seconds": 430,
-  "bytes": 3440376
+  "seconds": 534,
+  "bytes": 4274232
  },
  {
   "n": 15,
@@ -1248,44 +1312,77 @@
     ]
    }
   ],
-  "story": {
-   "id": 13,
-   "title": "See you at three",
-   "zh": "丽丽说：“我们下午三点见，好吗？”马克说：“好，下午见！”马克四点来了。丽丽问：“现在四点了！为什么？”马克说：“对不起！我的狗在我的衣服上睡觉。”丽丽问：“然后呢？”马克说：“然后我也睡觉了。”",
-   "lines": [
-    "丽丽说：“我们下午三点见，好吗？”",
-    "马克说：“好，下午见！”",
-    "马克四点来了。",
-    "丽丽问：“现在四点了！为什么？”",
-    "马克说：“对不起！我的狗在我的衣服上睡觉。”",
-    "丽丽问：“然后呢？”",
-    "马克说：“然后我也睡觉了。”"
+  "talk": {
+   "id": 3,
+   "title": "Xiaowen is tired",
+   "who": "小文",
+   "scene": "Your friend Xiaowen calls you from work.",
+   "turns": [
+    {
+     "hz": "昨天晚上我看电视，两点睡觉。你几点睡觉？",
+     "en": "Last night I watched TV and went to bed at two. When do you go to bed?",
+     "answers": [
+      {
+       "hz": "我十点睡觉。",
+       "en": "I go to bed at ten."
+      },
+      {
+       "hz": "我也很晚睡觉。",
+       "en": "I go to bed very late too."
+      }
+     ]
+    },
+    {
+     "hz": "那个故事很有意思！你喜欢看电视吗？",
+     "en": "That story was so interesting! Do you like watching TV?",
+     "answers": [
+      {
+       "hz": "喜欢，我每天看。",
+       "en": "Yes, I watch every day."
+      },
+      {
+       "hz": "不喜欢，我没有时间。",
+       "en": "No, I have no time."
+      }
+     ]
+    },
+    {
+     "hz": "我在上班，可是我很累。你今天忙吗？",
+     "en": "I'm at work, but I'm very tired. Are you busy today?",
+     "answers": [
+      {
+       "hz": "很忙，我也在上班。",
+       "en": "Very busy, I'm at work too."
+      },
+      {
+       "hz": "不忙，我在家休息。",
+       "en": "Not busy, I'm at home resting."
+      }
+     ]
+    },
+    {
+     "hz": "我想睡一会儿。你觉得可以吗？",
+     "en": "I want to sleep for a bit. Do you think that's OK?",
+     "answers": [
+      {
+       "hz": "可以，休息一会儿。",
+       "en": "Yes, rest for a bit."
+      },
+      {
+       "hz": "不可以，你在上班！",
+       "en": "No, you're at work!"
+      }
+     ]
+    }
    ],
-   "q": "现在几点了？",
-   "a": "现在四点了。",
-   "en": "Lili says: \"Let's meet at three this afternoon, OK?\" Mark says: \"OK, see you this afternoon!\" Mark comes at four. Lili asks: \"It is four o'clock now! Why?\" Mark says: \"Sorry! My dog was sleeping on my clothes.\" Lili asks: \"And then?\" Mark says: \"Then I went to sleep too.\""
+   "end": {
+    "hz": "老板来了！再见！",
+    "en": "The boss is coming! Bye!"
+   }
   },
-  "keys": [
-   "title",
-   "sounds",
-   "tone",
-   "yousay",
-   "four",
-   "oncemore",
-   "words",
-   "which",
-   "pairs",
-   "pairs.a",
-   "starts",
-   "story",
-   "story.q",
-   "story.a",
-   "story.en",
-   "bye"
-  ],
   "title": "Tones 15: xian",
-  "seconds": 414,
-  "bytes": 3314424
+  "seconds": 514,
+  "bytes": 4115832
  },
  {
   "n": 16,
@@ -1326,45 +1423,76 @@
     ]
    }
   ],
-  "story": {
-   "id": 14,
-   "title": "The first day of the year",
-   "zh": "今天是一年的第一天。爸爸说：“我要每天早上六点起床！”妈妈说：“很好！可是现在已经是中午了。”爸爸说：“对，今天我很累。”妈妈问：“那明天呢？”爸爸说：“明天我也会很累。”",
-   "lines": [
-    "今天是一年的第一天。",
-    "爸爸说：“我要每天早上六点起床！”",
-    "妈妈说：“很好！可是现在已经是中午了。”",
-    "爸爸说：“对，今天我很累。”",
-    "妈妈问：“那明天呢？”",
-    "爸爸说：“明天我也会很累。”"
+  "talk": {
+   "id": 4,
+   "title": "Mark cooks",
+   "who": "马克",
+   "scene": "It is New Year's Day. Mark wants to learn something new.",
+   "turns": [
+    {
+     "hz": "你好！今天是第一天，我很高兴！你呢？",
+     "en": "Hi! Today is the first day, I'm so happy! And you?",
+     "answers": [
+      {
+       "hz": "我也很高兴！",
+       "en": "I'm very happy too!"
+      },
+      {
+       "hz": "我高兴，可是很累。",
+       "en": "I'm happy, but very tired."
+      }
+     ]
+    },
+    {
+     "hz": "我想学习做饭。你想学习什么？",
+     "en": "I want to learn to cook. What do you want to learn?",
+     "answers": [
+      {
+       "hz": "我想学习中文。",
+       "en": "I want to learn Chinese."
+      },
+      {
+       "hz": "我也想学习做饭。",
+       "en": "I want to learn to cook too."
+      }
+     ]
+    },
+    {
+     "hz": "我做了面条。我不喜欢，可是狗很喜欢！你会做饭吗？",
+     "en": "I made noodles. I don't like them, but the dog loves them! Can you cook?",
+     "answers": [
+      {
+       "hz": "会，我每天做饭。",
+       "en": "Yes, I cook every day."
+      },
+      {
+       "hz": "不会，我喜欢去饭店。",
+       "en": "No, I like going to restaurants."
+      }
+     ]
+    },
+    {
+     "hz": "明天我做饺子。你来吃吗？",
+     "en": "Tomorrow I'm making dumplings. Are you coming to eat?",
+     "answers": [
+      {
+       "hz": "来！谢谢你！",
+       "en": "I'm coming! Thank you!"
+      },
+      {
+       "hz": "对不起，明天我没有时间。",
+       "en": "Sorry, I have no time tomorrow."
+      }
+     ]
+    }
    ],
-   "q": "爸爸想几点起床？",
-   "a": "他想早上六点起床。",
-   "en": "Today is the first day of the year. Dad says: \"I am going to get up at six every morning!\" Mum says: \"Very good! But it is already noon now.\" Dad says: \"Right, today I am very tired.\" Mum asks: \"And tomorrow?\" Dad says: \"Tomorrow I will be very tired too.\""
+   "end": {
+    "hz": "好，狗会很高兴！",
+    "en": "OK, the dog will be very happy!"
+   }
   },
-  "keys": [
-   "title",
-   "sounds",
-   "tone",
-   "yousay",
-   "four",
-   "oncemore",
-   "words",
-   "same",
-   "same.no",
-   "same.yes",
-   "same.two",
-   "pairs",
-   "pairs.a",
-   "mix",
-   "story",
-   "story.q",
-   "story.a",
-   "story.en",
-   "bye"
-  ],
   "title": "Tones 16: xi",
-  "seconds": 458,
-  "bytes": 3664630
+  "seconds": 556,
+  "bytes": 4451446
  }
 ]

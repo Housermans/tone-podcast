@@ -556,20 +556,23 @@
   "title": "Listening 7: Da Ming looks for the restaurant",
   "sentences": [
    {
-    "hz": "我们九点上课。",
-    "en": "Our class starts at nine."
+    "hz": "我自己做饭。",
+    "en": "I cook for myself."
    },
    {
-    "hz": "请给我一碗面条。",
-    "en": "Please give me a bowl of noodles."
+    "hz": "我喜欢那个人。",
+    "en": "I like that person.",
+    "tatoeba": 1749861
    },
    {
-    "hz": "我喜欢听中文故事。",
-    "en": "I like listening to stories in Chinese."
+    "hz": "我每天都说英语。",
+    "en": "I speak English daily.",
+    "tatoeba": 2030788
    },
    {
-    "hz": "七月和八月人很多。",
-    "en": "It's crowded in July and August."
+    "hz": "我不知道他的姓。",
+    "en": "I don't know his last name.",
+    "tatoeba": 4815106
    }
   ],
   "story": {
@@ -625,22 +628,11 @@
      "The old man says: \"That is my cat! It is eating your chicken!\""
     ]
    ],
-   "q": "猫为什么去饭店？",
-   "a": "因为它想吃鸡。"
+   "q": "走了很多路，谁不累？",
+   "a": "爷爷不累。"
   },
-  "keys": [
-   "title",
-   "sentences",
-   "fast",
-   "story",
-   "story.q",
-   "story.a",
-   "story.en",
-   "story.fast",
-   "bye"
-  ],
-  "seconds": 430,
-  "bytes": 3438295
+  "seconds": 395,
+  "bytes": 3159511
  },
  {
   "n": 8,
@@ -649,21 +641,20 @@
   "title": "Listening 8: Left or right?",
   "sentences": [
    {
-    "hz": "你有时间吗？",
-    "en": "Do you have time?"
+    "hz": "我还可以，你呢？",
+    "en": "I'm all right, and you?"
    },
    {
-    "hz": "现在八点半。",
-    "en": "It's half past eight."
+    "hz": "我有两个朋友。",
+    "en": "I have two friends."
    },
    {
-    "hz": "我十二岁了。",
-    "en": "I'm twelve.",
-    "tatoeba": 9959852
+    "hz": "这个杯子很大。",
+    "en": "This cup is big."
    },
    {
-    "hz": "教室里有二十个学生。",
-    "en": "There are twenty students in the classroom."
+    "hz": "你哥哥有女朋友吗？",
+    "en": "Does your older brother have a girlfriend?"
    }
   ],
   "story": {
@@ -723,22 +714,11 @@
      "The boss says: \"Very good! Then go right every day and buy me coffee!\""
     ]
    ],
-   "q": "大明为什么去了右边？",
-   "a": "因为他喜欢咖啡。"
+   "q": "谁给大明写了路？",
+   "a": "小文给他写了路。"
   },
-  "keys": [
-   "title",
-   "sentences",
-   "fast",
-   "story",
-   "story.q",
-   "story.a",
-   "story.en",
-   "story.fast",
-   "bye"
-  ],
-  "seconds": 482,
-  "bytes": 3854149
+  "seconds": 462,
+  "bytes": 3694213
  },
  {
   "n": 9,
@@ -747,21 +727,21 @@
   "title": "Listening 9: Waiting for the bus",
   "sentences": [
    {
-    "hz": "我喜欢听他说话。",
-    "en": "I like listening to him talk."
+    "hz": "我没有时间。",
+    "en": "I don't have time."
    },
    {
-    "hz": "他们有很多朋友。",
-    "en": "They have many friends.",
-    "tatoeba": 8866915
+    "hz": "我要咖啡，谢谢。",
+    "en": "Coffee, please.",
+    "tatoeba": 5092616
    },
    {
-    "hz": "老师点蛋糕，我点咖啡。",
-    "en": "The teacher orders cake, I order coffee."
+    "hz": "他点的蛋糕很大。",
+    "en": "The cake he ordered is big."
    },
    {
-    "hz": "汉字很难，但是很有意思。",
-    "en": "Characters are hard, but fascinating."
+    "hz": "我们家有五口人。",
+    "en": "There are five people in our family."
    }
   ],
   "story": {
@@ -817,22 +797,11 @@
      "Teacher Gāo says: \"Never mind, the cat is still waiting for you. It wants to eat your dinner!\""
     ]
    ],
-   "q": "大明等几路车？",
-   "a": "他等四路车。"
+   "q": "最后小文的猫想要什么？",
+   "a": "它想吃大明的晚饭。"
   },
-  "keys": [
-   "title",
-   "sentences",
-   "fast",
-   "story",
-   "story.q",
-   "story.a",
-   "story.en",
-   "story.fast",
-   "bye"
-  ],
-  "seconds": 449,
-  "bytes": 3589578
+  "seconds": 432,
+  "bytes": 3456906
  },
  {
   "n": 10,
@@ -841,21 +810,21 @@
   "title": "Listening 10: The wrong train",
   "sentences": [
    {
-    "hz": "她在喝苹果汁。",
-    "en": "She's drinking apple juice.",
-    "tatoeba": 2777869
+    "hz": "我每天六点起床。",
+    "en": "I get up at six every day."
    },
    {
-    "hz": "他是我的同学。",
-    "en": "He is my classmate."
+    "hz": "这个句子我看不懂。",
+    "en": "I can't read this sentence."
    },
    {
-    "hz": "你知道她的名字吗？",
-    "en": "Do you know her name?"
+    "hz": "我的老师是美国人。",
+    "en": "My teacher is American."
    },
    {
-    "hz": "我每天练习说中文。",
-    "en": "I practise speaking Chinese every day."
+    "hz": "这些蛋糕中我最喜欢这个。",
+    "en": "Out of these cakes, I like this one the best.",
+    "tatoeba": 9959110
    }
   ],
   "story": {
@@ -915,22 +884,11 @@
      "Mark says: \"Then let us go and eat noodles at Xiao Wen's restaurant. On foot!\""
     ]
    ],
-   "q": "他们为什么不坐公共汽车？",
-   "a": "因为等公共汽车太慢了。"
+   "q": "谁不会买票？",
+   "a": "大明不会买票。"
   },
-  "keys": [
-   "title",
-   "sentences",
-   "fast",
-   "story",
-   "story.q",
-   "story.a",
-   "story.en",
-   "story.fast",
-   "bye"
-  ],
-  "seconds": 446,
-  "bytes": 3572103
+  "seconds": 444,
+  "bytes": 3555783
  },
  {
   "n": 11,
@@ -939,20 +897,20 @@
   "title": "Listening 11: A little faster!",
   "sentences": [
    {
-    "hz": "今天星期三。",
-    "en": "Today is Wednesday."
+    "hz": "你吃早饭了吗？",
+    "en": "Have you had breakfast?"
    },
    {
-    "hz": "我昨天没上班。",
-    "en": "I didn't work yesterday."
+    "hz": "一年有十二个月。",
+    "en": "A year has twelve months."
    },
    {
-    "hz": "你要咖啡还是蛋糕？",
-    "en": "Do you want coffee or cake?"
+    "hz": "我喜欢听中文故事。",
+    "en": "I like listening to stories in Chinese."
    },
    {
-    "hz": "这是我第一次见她。",
-    "en": "This is the first time I've met her."
+    "hz": "她不是学生，她是老师。",
+    "en": "She's not a student, she's a teacher."
    }
   ],
   "story": {
@@ -1012,22 +970,11 @@
      "Now the boss is happy and says: \"Da Ming, take a taxi tomorrow too!\""
     ]
    ],
-   "q": "谁要了三碗面条？",
-   "a": "司机要了三碗面条。"
+   "q": "最后老板为什么高兴了？",
+   "a": "因为司机要了三碗面条。"
   },
-  "keys": [
-   "title",
-   "sentences",
-   "fast",
-   "story",
-   "story.q",
-   "story.a",
-   "story.en",
-   "story.fast",
-   "bye"
-  ],
-  "seconds": 476,
-  "bytes": 3808840
+  "seconds": 478,
+  "bytes": 3820744
  },
  {
   "n": 12,
@@ -1036,21 +983,23 @@
   "title": "Listening 12: Grandma is coming",
   "sentences": [
    {
-    "hz": "小事，不用谢。",
-    "en": "It's a small thing, no need to thank me."
+    "hz": "你家有猫吗？",
+    "en": "Have you got a cat in your house?",
+    "tatoeba": 10966807
    },
    {
-    "hz": "请你听我说。",
-    "en": "Please listen to me."
+    "hz": "他说了些什么。",
+    "en": "He said something.",
+    "tatoeba": 7771887
    },
    {
-    "hz": "他们都不是美国人。",
-    "en": "None of them are American."
+    "hz": "明天见，谢谢大家！",
+    "en": "See you tomorrow, thanks everyone!"
    },
    {
-    "hz": "这个女孩子在喝茶。",
-    "en": "The girl is drinking tea.",
-    "tatoeba": 1130853
+    "hz": "你是美国人还是法国人？",
+    "en": "Are you American or French?",
+    "tatoeba": 340489
    }
   ],
   "story": {
@@ -1110,22 +1059,11 @@
      "Grandma says: \"Nobody told me. I saw a cat, and I just followed it!\""
     ]
    ],
-   "q": "大明为什么没找到奶奶？",
-   "a": "因为他在火车站的后面等。"
+   "q": "大明在哪儿找到了奶奶？",
+   "a": "他在饭店里找到了奶奶。"
   },
-  "keys": [
-   "title",
-   "sentences",
-   "fast",
-   "story",
-   "story.q",
-   "story.a",
-   "story.en",
-   "story.fast",
-   "bye"
-  ],
-  "seconds": 444,
-  "bytes": 3554057
+  "seconds": 440,
+  "bytes": 3519305
  },
  {
   "n": 13,
@@ -1134,20 +1072,20 @@
   "title": "Listening 13: Grandma knows the way",
   "sentences": [
    {
-    "hz": "店里人很多。",
-    "en": "The shop is crowded."
+    "hz": "我们都是学生。",
+    "en": "We are all students."
    },
    {
-    "hz": "我不能喝啤酒。",
-    "en": "I can't drink beer."
+    "hz": "你认识我妈吗？",
+    "en": "Do you know my mum?"
    },
    {
-    "hz": "一年有十二个月。",
-    "en": "A year has twelve months."
+    "hz": "我可以用你的杯子吗？",
+    "en": "May I use your cup?"
    },
    {
-    "hz": "他有两只猫，没有狗。",
-    "en": "He has two cats and no dog."
+    "hz": "明天我想见我的朋友。",
+    "en": "Tomorrow I want to see my friend."
    }
   ],
   "story": {
@@ -1211,21 +1149,10 @@
      "Grandma says: \"Yes, very near. But when you walk with Da Ming, it is very far!\""
     ]
    ],
-   "q": "走了四十分钟，他们到了哪儿？",
-   "a": "他们到了火车站。"
+   "q": "喝茶的地方在哪儿？",
+   "a": "那个地方在学校后面。"
   },
-  "keys": [
-   "title",
-   "sentences",
-   "fast",
-   "story",
-   "story.q",
-   "story.a",
-   "story.en",
-   "story.fast",
-   "bye"
-  ],
-  "seconds": 499,
-  "bytes": 3992013
+  "seconds": 498,
+  "bytes": 3983565
  }
 ]
