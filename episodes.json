@@ -1159,8 +1159,8 @@
    }
   },
   "title": "Tones 13: sheng",
-  "seconds": 534,
-  "bytes": 4276345
+  "seconds": 531,
+  "bytes": 4247353
  },
  {
   "n": 14,
@@ -1270,8 +1270,8 @@
    }
   },
   "title": "Tones 14: qian",
-  "seconds": 534,
-  "bytes": 4274232
+  "seconds": 529,
+  "bytes": 4234680
  },
  {
   "n": 15,
@@ -1381,8 +1381,8 @@
    }
   },
   "title": "Tones 15: xian",
-  "seconds": 514,
-  "bytes": 4115832
+  "seconds": 509,
+  "bytes": 4074744
  },
  {
   "n": 16,
@@ -1492,7 +1492,7 @@
    }
   },
   "title": "Tones 16: xi",
-  "seconds": 556,
-  "bytes": 4451446
+  "seconds": 554,
+  "bytes": 4431094
  }
 ]
