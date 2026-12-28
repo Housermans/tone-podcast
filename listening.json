@@ -556,23 +556,21 @@
   "title": "Listening 7: Da Ming looks for the restaurant",
   "sentences": [
    {
-    "hz": "我自己做饭。",
-    "en": "I cook for myself."
+    "hz": "我很好。你呢？",
+    "en": "I’m fine. And you?",
+    "tatoeba": 10026182
    },
    {
-    "hz": "我喜欢那个人。",
-    "en": "I like that person.",
-    "tatoeba": 1749861
+    "hz": "今天星期几？",
+    "en": "What day of the week is it?"
    },
    {
-    "hz": "我每天都说英语。",
-    "en": "I speak English daily.",
-    "tatoeba": 2030788
+    "hz": "我每天吃一个苹果。",
+    "en": "I eat an apple every day."
    },
    {
-    "hz": "我不知道他的姓。",
-    "en": "I don't know his last name.",
-    "tatoeba": 4815106
+    "hz": "我觉得中文很有意思。",
+    "en": "I think Chinese is fascinating."
    }
   ],
   "story": {
@@ -628,11 +626,11 @@
      "The old man says: \"That is my cat! It is eating your chicken!\""
     ]
    ],
-   "q": "走了很多路，谁不累？",
-   "a": "爷爷不累。"
+   "q": "大明为什么不认识路？",
+   "a": "因为他昨天来了。"
   },
-  "seconds": 395,
-  "bytes": 3159511
+  "seconds": 416,
+  "bytes": 3328471
  },
  {
   "n": 8,
@@ -641,20 +639,20 @@
   "title": "Listening 8: Left or right?",
   "sentences": [
    {
+    "hz": "她们都是老师。",
+    "en": "They are all teachers."
+   },
+   {
+    "hz": "我看不懂汉字。",
+    "en": "I can't read Chinese characters."
+   },
+   {
     "hz": "我还可以，你呢？",
     "en": "I'm all right, and you?"
    },
    {
-    "hz": "我有两个朋友。",
-    "en": "I have two friends."
-   },
-   {
-    "hz": "这个杯子很大。",
-    "en": "This cup is big."
-   },
-   {
-    "hz": "你哥哥有女朋友吗？",
-    "en": "Does your older brother have a girlfriend?"
+    "hz": "我要米饭，她要面条。",
+    "en": "I'll have rice, she'll have noodles."
    }
   ],
   "story": {
@@ -717,8 +715,8 @@
    "q": "谁给大明写了路？",
    "a": "小文给他写了路。"
   },
-  "seconds": 462,
-  "bytes": 3694213
+  "seconds": 479,
+  "bytes": 3829189
  },
  {
   "n": 9,
@@ -727,21 +725,22 @@
   "title": "Listening 9: Waiting for the bus",
   "sentences": [
    {
+    "hz": "下一个给你。",
+    "en": "The next one's for you.",
+    "tatoeba": 5576809
+   },
+   {
+    "hz": "老师在中国。",
+    "en": "The teacher is in China."
+   },
+   {
     "hz": "我没有时间。",
     "en": "I don't have time."
    },
    {
-    "hz": "我要咖啡，谢谢。",
-    "en": "Coffee, please.",
-    "tatoeba": 5092616
-   },
-   {
-    "hz": "他点的蛋糕很大。",
-    "en": "The cake he ordered is big."
-   },
-   {
-    "hz": "我们家有五口人。",
-    "en": "There are five people in our family."
+    "hz": "你的孩子多大了？",
+    "en": "How old are your kids?",
+    "tatoeba": 478790
    }
   ],
   "story": {
@@ -797,11 +796,11 @@
      "Teacher Gāo says: \"Never mind, the cat is still waiting for you. It wants to eat your dinner!\""
     ]
    ],
-   "q": "最后小文的猫想要什么？",
-   "a": "它想吃大明的晚饭。"
+   "q": "等了十分钟，车为什么没来？",
+   "a": "因为四路车在路的右边。"
   },
-  "seconds": 432,
-  "bytes": 3456906
+  "seconds": 448,
+  "bytes": 3588426
  },
  {
   "n": 10,
@@ -810,21 +809,23 @@
   "title": "Listening 10: The wrong train",
   "sentences": [
    {
-    "hz": "我每天六点起床。",
-    "en": "I get up at six every day."
+    "hz": "现在四点整。",
+    "en": "It's now exactly four o'clock.",
+    "tatoeba": 2041418
    },
    {
-    "hz": "这个句子我看不懂。",
-    "en": "I can't read this sentence."
+    "hz": "她在喝苹果汁。",
+    "en": "She's drinking apple juice.",
+    "tatoeba": 2777869
    },
    {
-    "hz": "我的老师是美国人。",
-    "en": "My teacher is American."
+    "hz": "我每天都说英语。",
+    "en": "I speak English daily.",
+    "tatoeba": 2030788
    },
    {
-    "hz": "这些蛋糕中我最喜欢这个。",
-    "en": "Out of these cakes, I like this one the best.",
-    "tatoeba": 9959110
+    "hz": "一年有十二个月。",
+    "en": "A year has twelve months."
    }
   ],
   "story": {
@@ -884,11 +885,11 @@
      "Mark says: \"Then let us go and eat noodles at Xiao Wen's restaurant. On foot!\""
     ]
    ],
-   "q": "谁不会买票？",
-   "a": "大明不会买票。"
+   "q": "坐错了，大明为什么还很高兴？",
+   "a": "因为马克也不认识路。"
   },
-  "seconds": 444,
-  "bytes": 3555783
+  "seconds": 455,
+  "bytes": 3639111
  },
  {
   "n": 11,
@@ -897,20 +898,20 @@
   "title": "Listening 11: A little faster!",
   "sentences": [
    {
-    "hz": "你吃早饭了吗？",
-    "en": "Have you had breakfast?"
+    "hz": "今天星期三。",
+    "en": "Today is Wednesday."
    },
    {
-    "hz": "一年有十二个月。",
-    "en": "A year has twelve months."
+    "hz": "午饭我吃面条。",
+    "en": "For lunch I have noodles."
    },
    {
-    "hz": "我喜欢听中文故事。",
-    "en": "I like listening to stories in Chinese."
+    "hz": "好久不见，你怎么样？",
+    "en": "Long time no see, how are you?"
    },
    {
-    "hz": "她不是学生，她是老师。",
-    "en": "She's not a student, she's a teacher."
+    "hz": "他们都不是美国人。",
+    "en": "None of them are American."
    }
   ],
   "story": {
@@ -970,11 +971,11 @@
      "Now the boss is happy and says: \"Da Ming, take a taxi tomorrow too!\""
     ]
    ],
-   "q": "最后老板为什么高兴了？",
-   "a": "因为司机要了三碗面条。"
+   "q": "谁跟爷爷一起走路？",
+   "a": "他的猫跟他一起走路。"
   },
-  "seconds": 478,
-  "bytes": 3820744
+  "seconds": 488,
+  "bytes": 3906184
  },
  {
   "n": 12,
@@ -983,23 +984,22 @@
   "title": "Listening 12: Grandma is coming",
   "sentences": [
    {
-    "hz": "你家有猫吗？",
-    "en": "Have you got a cat in your house?",
-    "tatoeba": 10966807
+    "hz": "她睡了一整天。",
+    "en": "She slept all day.",
+    "tatoeba": 13244314
    },
    {
-    "hz": "他说了些什么。",
-    "en": "He said something.",
-    "tatoeba": 7771887
+    "hz": "你喝很多牛奶吗？",
+    "en": "Do you drink a lot of milk?",
+    "tatoeba": 5906575
    },
    {
-    "hz": "明天见，谢谢大家！",
-    "en": "See you tomorrow, thanks everyone!"
+    "hz": "这个词是什么意思？",
+    "en": "What does this word mean?"
    },
    {
-    "hz": "你是美国人还是法国人？",
-    "en": "Are you American or French?",
-    "tatoeba": 340489
+    "hz": "不好意思，你叫什么？",
+    "en": "Sorry, what's your name?"
    }
   ],
   "story": {
@@ -1059,11 +1059,11 @@
      "Grandma says: \"Nobody told me. I saw a cat, and I just followed it!\""
     ]
    ],
-   "q": "大明在哪儿找到了奶奶？",
-   "a": "他在饭店里找到了奶奶。"
+   "q": "奶奶的火车几点到？",
+   "a": "她的火车两点到。"
   },
-  "seconds": 440,
-  "bytes": 3519305
+  "seconds": 457,
+  "bytes": 3654281
  },
  {
   "n": 13,
@@ -1072,20 +1072,20 @@
   "title": "Listening 13: Grandma knows the way",
   "sentences": [
    {
-    "hz": "我们都是学生。",
-    "en": "We are all students."
+    "hz": "我在学习中文。",
+    "en": "I'm studying Chinese."
+   },
+   {
+    "hz": "请说慢一点儿。",
+    "en": "Please speak a bit more slowly."
    },
    {
     "hz": "你认识我妈吗？",
     "en": "Do you know my mum?"
    },
    {
-    "hz": "我可以用你的杯子吗？",
-    "en": "May I use your cup?"
-   },
-   {
-    "hz": "明天我想见我的朋友。",
-    "en": "Tomorrow I want to see my friend."
+    "hz": "我每天六点起床。",
+    "en": "I get up at six every day."
    }
   ],
   "story": {
@@ -1149,10 +1149,10 @@
      "Grandma says: \"Yes, very near. But when you walk with Da Ming, it is very far!\""
     ]
    ],
-   "q": "喝茶的地方在哪儿？",
-   "a": "那个地方在学校后面。"
+   "q": "那个地方很近。奶奶为什么说很远？",
+   "a": "因为大明走错了路，所以他们走了很久。"
   },
-  "seconds": 498,
-  "bytes": 3983565
+  "seconds": 516,
+  "bytes": 4128909
  }
 ]
