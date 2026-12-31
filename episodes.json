@@ -1494,5 +1494,782 @@
   "title": "Tones 16: xi",
   "seconds": 554,
   "bytes": 4431094
+ },
+ {
+  "n": 17,
+  "date": "2027-01-02",
+  "file": "tone-017.mp3",
+  "sounds": [
+   {
+    "base": "fa",
+    "words": [
+     {
+      "hz": "法官",
+      "py": "fǎ guān",
+      "en": "judge",
+      "tone": 3,
+      "t2": 1
+     },
+     {
+      "hz": "罚款",
+      "py": "fá kuǎn",
+      "en": "to fine",
+      "tone": 2,
+      "t2": 3
+     },
+     {
+      "hz": "发现",
+      "py": "fā xiàn",
+      "en": "to notice",
+      "tone": 1,
+      "t2": 4
+     },
+     {
+      "hz": "法律",
+      "py": "fǎ lǜ",
+      "en": "law",
+      "tone": 3,
+      "t2": 4
+     }
+    ]
+   }
+  ],
+  "talk": {
+   "id": 5,
+   "title": "Daming is lost",
+   "who": "大明",
+   "scene": "You are meeting Daming at a restaurant. He always loses his way.",
+   "turns": [
+    {
+     "hz": "我在找饭馆，可是我不认识路。你在哪儿？",
+     "en": "I'm looking for the restaurant, but I don't know the way. Where are you?",
+     "answers": [
+      {
+       "hz": "我已经到了。",
+       "en": "I'm already here."
+      },
+      {
+       "hz": "我还在家。",
+       "en": "I'm still at home."
+      }
+     ]
+    },
+    {
+     "hz": "我在一个大商店前面。饭馆远吗？",
+     "en": "I'm in front of a big shop. Is the restaurant far?",
+     "answers": [
+      {
+       "hz": "不远，走五分钟就到。",
+       "en": "Not far, it's a five-minute walk."
+      },
+      {
+       "hz": "很远，坐地铁吧。",
+       "en": "It's far, take the metro."
+      }
+     ]
+    },
+    {
+     "hz": "左边是医院，右边是学校。我去左边还是右边？",
+     "en": "On the left is a hospital, on the right a school. Do I go left or right?",
+     "answers": [
+      {
+       "hz": "去左边。",
+       "en": "Go left."
+      },
+      {
+       "hz": "我也不知道！",
+       "en": "I don't know either!"
+      }
+     ]
+    },
+    {
+     "hz": "哇，前面是我家！你饿吗？",
+     "en": "Wow, that's my home in front of me! Are you hungry?",
+     "answers": [
+      {
+       "hz": "很饿！我想吃饺子。",
+       "en": "Very hungry! I'd like dumplings."
+      },
+      {
+       "hz": "不饿，我可以等。",
+       "en": "Not hungry, I can wait."
+      }
+     ]
+    }
+   ],
+   "end": {
+    "hz": "来我家吃饭吧！",
+    "en": "Come and eat at my place!"
+   }
+  },
+  "title": "Tones 17: fa",
+  "seconds": 502,
+  "bytes": 4016950
+ },
+ {
+  "n": 18,
+  "date": "2027-01-03",
+  "file": "tone-018.mp3",
+  "sounds": [
+   {
+    "base": "ju",
+    "words": [
+     {
+      "hz": "局面",
+      "py": "jú miàn",
+      "en": "aspect",
+      "tone": 2,
+      "t2": 4
+     },
+     {
+      "hz": "居民",
+      "py": "jū mín",
+      "en": "resident",
+      "tone": 1,
+      "t2": 2
+     },
+     {
+      "hz": "举行",
+      "py": "jǔ xíng",
+      "en": "to hold",
+      "tone": 3,
+      "t2": 2
+     },
+     {
+      "hz": "具体",
+      "py": "jù tǐ",
+      "en": "concrete",
+      "tone": 4,
+      "t2": 3
+     }
+    ]
+   }
+  ],
+  "talk": {
+   "id": 6,
+   "title": "The bus is late",
+   "who": "小文",
+   "scene": "Your friend Xiaowen calls you from the bus stop.",
+   "turns": [
+    {
+     "hz": "我在等公共汽车。我已经等了二十分钟！你也坐公共汽车吗？",
+     "en": "I'm waiting for the bus. I've been waiting for twenty minutes! Do you take the bus too?",
+     "answers": [
+      {
+       "hz": "我也坐公共汽车。",
+       "en": "I take the bus too."
+      },
+      {
+       "hz": "不坐，我喜欢走路。",
+       "en": "No, I like walking."
+      }
+     ]
+    },
+    {
+     "hz": "车来了，可是人太多了！我坐车，还是再等一会儿？",
+     "en": "Here's the bus, but there are too many people! Do I take it, or wait a bit longer?",
+     "answers": [
+      {
+       "hz": "坐吧，没有时间了！",
+       "en": "Take it, there's no time left!"
+      },
+      {
+       "hz": "再等一会儿吧。",
+       "en": "Wait a bit longer."
+      }
+     ]
+    },
+    {
+     "hz": "昨天我也很晚到，老板不高兴。今天我说什么？",
+     "en": "Yesterday I arrived late too, and the boss wasn't happy. What do I say today?",
+     "answers": [
+      {
+       "hz": "你说对不起。",
+       "en": "Say sorry."
+      },
+      {
+       "hz": "你说车太慢了。",
+       "en": "Say the bus was too slow."
+      }
+     ]
+    },
+    {
+     "hz": "好。晚上我想休息。你来我家看电视吗？",
+     "en": "OK. Tonight I want to rest. Are you coming to my place to watch TV?",
+     "answers": [
+      {
+       "hz": "来！我七点到。",
+       "en": "Yes! I'll be there at seven."
+      },
+      {
+       "hz": "今天不能，我很累。",
+       "en": "I can't today, I'm very tired."
+      }
+     ]
+    }
+   ],
+   "end": {
+    "hz": "哇，今天是星期天，我不上班！",
+    "en": "Wow, today is Sunday, I don't work!"
+   }
+  },
+  "title": "Tones 18: ju",
+  "seconds": 531,
+  "bytes": 4246390
+ },
+ {
+  "n": 19,
+  "date": "2027-01-04",
+  "file": "tone-019.mp3",
+  "sounds": [
+   {
+    "base": "fang",
+    "words": [
+     {
+      "hz": "方便",
+      "py": "fāng biàn",
+      "en": "convenient",
+      "tone": 1,
+      "t2": 4
+     },
+     {
+      "hz": "放假",
+      "py": "fàng jià",
+      "en": "to have a holiday or vacation",
+      "tone": 4,
+      "t2": 4
+     },
+     {
+      "hz": "房间",
+      "py": "fáng jiān",
+      "en": "room",
+      "tone": 2,
+      "t2": 1
+     },
+     {
+      "hz": "房子",
+      "py": "fáng zi",
+      "en": "house",
+      "tone": 2,
+      "t2": 0
+     }
+    ]
+   }
+  ],
+  "talk": {
+   "id": 7,
+   "title": "Lili buys cups",
+   "who": "丽丽",
+   "scene": "Your friend Lili calls you from a shop.",
+   "turns": [
+    {
+     "hz": "我在商店买东西。你喜欢买东西吗？",
+     "en": "I'm in a shop, buying things. Do you like shopping?",
+     "answers": [
+      {
+       "hz": "喜欢，可是我没有钱。",
+       "en": "Yes, but I have no money."
+      },
+      {
+       "hz": "不喜欢，我觉得很累。",
+       "en": "No, I find it tiring."
+      }
+     ]
+    },
+    {
+     "hz": "这个杯子很可爱，五十块。你觉得怎么样？",
+     "en": "This cup is very cute, fifty yuan. What do you think?",
+     "answers": [
+      {
+       "hz": "很好，买吧！",
+       "en": "Very nice, buy it!"
+      },
+      {
+       "hz": "五十块太多了！",
+       "en": "Fifty yuan is too much!"
+      }
+     ]
+    },
+    {
+     "hz": "老板说，买两个，八十块。你也要一个吗？",
+     "en": "The shopkeeper says two are eighty yuan. Do you want one too?",
+     "answers": [
+      {
+       "hz": "好，我也要一个！",
+       "en": "Yes, I want one too!"
+      },
+      {
+       "hz": "不要，我有很多杯子。",
+       "en": "No, I have a lot of cups."
+      }
+     ]
+    },
+    {
+     "hz": "我买了两个！现在我很渴。你想喝什么？",
+     "en": "I bought two! Now I'm very thirsty. What would you like to drink?",
+     "answers": [
+      {
+       "hz": "我想喝咖啡。",
+       "en": "I'd like coffee."
+      },
+      {
+       "hz": "我想喝茶。",
+       "en": "I'd like tea."
+      }
+     ]
+    }
+   ],
+   "end": {
+    "hz": "好，我们已经有杯子了！",
+    "en": "Good, we already have the cups!"
+   }
+  },
+  "title": "Tones 19: fang",
+  "seconds": 538,
+  "bytes": 4302264
+ },
+ {
+  "n": 20,
+  "date": "2027-01-05",
+  "file": "tone-020.mp3",
+  "sounds": [
+   {
+    "base": "fen",
+    "words": [
+     {
+      "hz": "粉碎",
+      "py": "fěn suì",
+      "en": "to crush",
+      "tone": 3,
+      "t2": 4
+     },
+     {
+      "hz": "分数",
+      "py": "fēn shù",
+      "en": "grade",
+      "tone": 1,
+      "t2": 4
+     },
+     {
+      "hz": "坟墓",
+      "py": "fén mù",
+      "en": "grave",
+      "tone": 2,
+      "t2": 4
+     },
+     {
+      "hz": "奋斗",
+      "py": "fèn dòu",
+      "en": "to strive",
+      "tone": 4,
+      "t2": 4
+     }
+    ]
+   }
+  ],
+  "talk": {
+   "id": 8,
+   "title": "Mark flies to Beijing",
+   "who": "马克",
+   "scene": "Your friend Mark is going to Beijing tomorrow.",
+   "turns": [
+    {
+     "hz": "明天我坐飞机去北京。你喜欢坐飞机吗？",
+     "en": "Tomorrow I'm flying to Beijing. Do you like flying?",
+     "answers": [
+      {
+       "hz": "喜欢，飞机很快。",
+       "en": "Yes, a plane is fast."
+      },
+      {
+       "hz": "不喜欢，我觉得很累。",
+       "en": "No, I find it tiring."
+      }
+     ]
+    },
+    {
+     "hz": "飞机早上六点飞，太早了！我几点起床？",
+     "en": "The plane leaves at six in the morning, too early! What time do I get up?",
+     "answers": [
+      {
+       "hz": "三点起床吧。",
+       "en": "Get up at three."
+      },
+      {
+       "hz": "今天晚上不要睡觉！",
+       "en": "Don't go to bed tonight!"
+      }
+     ]
+    },
+    {
+     "hz": "我想给你买一点儿东西。你喜欢什么？",
+     "en": "I want to buy you a little something. What do you like?",
+     "answers": [
+      {
+       "hz": "我喜欢喝茶。",
+       "en": "I like tea."
+      },
+      {
+       "hz": "不用，谢谢你！",
+       "en": "No need, thank you!"
+      }
+     ]
+    },
+    {
+     "hz": "可是我的狗不能坐飞机。它可以住在你家吗？",
+     "en": "But my dog can't go by plane. Can it stay at your place?",
+     "answers": [
+      {
+       "hz": "可以，我很喜欢狗！",
+       "en": "Yes, I like dogs a lot!"
+      },
+      {
+       "hz": "不好意思，我家很小。",
+       "en": "Sorry, my home is very small."
+      }
+     ]
+    }
+   ],
+   "end": {
+    "hz": "狗在听我们说话。它也想去北京！",
+    "en": "The dog is listening to us. It wants to go to Beijing too!"
+   }
+  },
+  "title": "Tones 20: fen",
+  "seconds": 536,
+  "bytes": 4290551
+ },
+ {
+  "n": 21,
+  "date": "2027-01-06",
+  "file": "tone-021.mp3",
+  "sounds": [
+   {
+    "base": "hui",
+    "words": [
+     {
+      "hz": "恢复",
+      "py": "huī fù",
+      "en": "to reinstate",
+      "tone": 1,
+      "t2": 4
+     },
+     {
+      "hz": "悔恨",
+      "py": "huǐ hèn",
+      "en": "remorse",
+      "tone": 3,
+      "t2": 4
+     },
+     {
+      "hz": "灰尘",
+      "py": "huī chén",
+      "en": "dust",
+      "tone": 1,
+      "t2": 2
+     },
+     {
+      "hz": "灰心",
+      "py": "huī xīn",
+      "en": "to lose heart",
+      "tone": 1,
+      "t2": 1
+     }
+    ]
+   }
+  ],
+  "talk": {
+   "id": 9,
+   "title": "Where is the cat?",
+   "who": "小文",
+   "scene": "Your friend Xiaowen is looking for her cat.",
+   "turns": [
+    {
+     "hz": "我的猫不在家，我在找它。你现在有时间吗？",
+     "en": "My cat isn't home, I'm looking for it. Do you have time now?",
+     "answers": [
+      {
+       "hz": "有，我去你家。",
+       "en": "Yes, I'll go to your place."
+      },
+      {
+       "hz": "对不起，我现在很忙。",
+       "en": "Sorry, I'm very busy now."
+      }
+     ]
+    },
+    {
+     "hz": "它不在床上，也不在桌子上。你觉得它在哪儿？",
+     "en": "It isn't on the bed, and not on the table either. Where do you think it is?",
+     "answers": [
+      {
+       "hz": "它在衣服里睡觉。",
+       "en": "It's sleeping in the clothes."
+      },
+      {
+       "hz": "我不知道，再找一会儿吧。",
+       "en": "I don't know, look a bit longer."
+      }
+     ]
+    },
+    {
+     "hz": "它没有吃早饭！我想给它做饭。做什么？",
+     "en": "It hasn't had breakfast! I want to cook for it. What do I make?",
+     "answers": [
+      {
+       "hz": "做饺子吧！",
+       "en": "Make dumplings!"
+      },
+      {
+       "hz": "给它牛奶吧。",
+       "en": "Give it milk."
+      }
+     ]
+    },
+    {
+     "hz": "好。我很累，晚上想看电视。你晚上做什么？",
+     "en": "OK. I'm very tired, tonight I want to watch TV. What are you doing tonight?",
+     "answers": [
+      {
+       "hz": "我也看电视。",
+       "en": "I'm watching TV too."
+      },
+      {
+       "hz": "我想在家看书。",
+       "en": "I want to read a book at home."
+      }
+     ]
+    }
+   ],
+   "end": {
+    "hz": "我找到了！猫在我的包里睡觉！",
+    "en": "I found it! The cat is asleep in my bag!"
+   }
+  },
+  "title": "Tones 21: hui",
+  "seconds": 514,
+  "bytes": 4109495
+ },
+ {
+  "n": 22,
+  "date": "2027-01-07",
+  "file": "tone-022.mp3",
+  "sounds": [
+   {
+    "base": "ke",
+    "words": [
+     {
+      "hz": "可能",
+      "py": "kě néng",
+      "en": "might",
+      "tone": 3,
+      "t2": 2
+     },
+     {
+      "hz": "咳嗽",
+      "py": "ké sou",
+      "en": "to cough",
+      "tone": 2,
+      "t2": 0
+     },
+     {
+      "hz": "课本",
+      "py": "kè běn",
+      "en": "textbook",
+      "tone": 4,
+      "t2": 3
+     },
+     {
+      "hz": "课文",
+      "py": "kè wén",
+      "en": "text",
+      "tone": 4,
+      "t2": 2
+     }
+    ]
+   }
+  ],
+  "talk": {
+   "id": 10,
+   "title": "Dinner without a table",
+   "who": "丽丽",
+   "scene": "Your friend Lili has a plan for tomorrow evening.",
+   "turns": [
+    {
+     "hz": "明天晚上我做饭，很多朋友来我家。你能来吗？",
+     "en": "Tomorrow evening I'm cooking, and a lot of friends are coming to my place. Can you come?",
+     "answers": [
+      {
+       "hz": "能，谢谢你！",
+       "en": "I can, thank you!"
+      },
+      {
+       "hz": "可以，可是我八点到。",
+       "en": "Yes, but I'll be there at eight."
+      }
+     ]
+    },
+    {
+     "hz": "没问题。我想做法国菜。你喜欢法国菜吗？",
+     "en": "No problem. I want to make French food. Do you like French food?",
+     "answers": [
+      {
+       "hz": "喜欢，非常好吃！",
+       "en": "Yes, it's delicious!"
+      },
+      {
+       "hz": "还可以，我最喜欢中国菜。",
+       "en": "It's OK, I like Chinese food best."
+      }
+     ]
+    },
+    {
+     "hz": "可是我家没有桌子！我们在哪儿吃？",
+     "en": "But I have no table at home! Where do we eat?",
+     "answers": [
+      {
+       "hz": "在床上吃！",
+       "en": "On the bed!"
+      },
+      {
+       "hz": "来我家吃吧。",
+       "en": "Come and eat at my place."
+      }
+     ]
+    },
+    {
+     "hz": "好！你能买两瓶葡萄酒吗？",
+     "en": "OK! Can you buy two bottles of wine?",
+     "answers": [
+      {
+       "hz": "没问题，我去买。",
+       "en": "No problem, I'll go and buy them."
+      },
+      {
+       "hz": "我不喝酒，我买果汁吧。",
+       "en": "I don't drink, I'll buy juice."
+      }
+     ]
+    }
+   ],
+   "end": {
+    "hz": "谢谢！我还有一个问题：我不会做饭！",
+    "en": "Thanks! I have one more problem: I can't cook!"
+   }
+  },
+  "title": "Tones 22: ke",
+  "seconds": 540,
+  "bytes": 4322038
+ },
+ {
+  "n": 23,
+  "date": "2027-01-08",
+  "file": "tone-023.mp3",
+  "sounds": [
+   {
+    "base": "tong",
+    "words": [
+     {
+      "hz": "同时",
+      "py": "tóng shí",
+      "en": "at the same time",
+      "tone": 2,
+      "t2": 2
+     },
+     {
+      "hz": "痛苦",
+      "py": "tòng kǔ",
+      "en": "pain",
+      "tone": 4,
+      "t2": 3
+     },
+     {
+      "hz": "通过",
+      "py": "tōng guò",
+      "en": "to pass through",
+      "tone": 1,
+      "t2": 4
+     },
+     {
+      "hz": "痛快",
+      "py": "tòng kuài",
+      "en": "delighted",
+      "tone": 4,
+      "t2": 4
+     }
+    ]
+   }
+  ],
+  "talk": {
+   "id": 11,
+   "title": "The wrong bowl",
+   "who": "大明",
+   "scene": "Your friend Daming works in a restaurant. He calls after work.",
+   "turns": [
+    {
+     "hz": "今天饭馆里人很多，我很累。你今天怎么样？",
+     "en": "There were a lot of people in the restaurant today, I'm very tired. How was your day?",
+     "answers": [
+      {
+       "hz": "我也很累，我想休息。",
+       "en": "I'm tired too, I want to rest."
+      },
+      {
+       "hz": "很好，我今天不忙。",
+       "en": "Good, I wasn't busy today."
+      }
+     ]
+    },
+    {
+     "hz": "一个人要面条，可是我给了他饺子！你觉得他高兴吗？",
+     "en": "Someone wanted noodles, but I gave him dumplings! Do you think he was happy?",
+     "answers": [
+      {
+       "hz": "不高兴，他想吃面条！",
+       "en": "No, he wanted noodles!"
+      },
+      {
+       "hz": "高兴，饺子也很好吃。",
+       "en": "Yes, dumplings are good too."
+      }
+     ]
+    },
+    {
+     "hz": "他说饺子非常好吃，吃了三碗！你能吃几碗？",
+     "en": "He said the dumplings were delicious, and ate three bowls! How many bowls can you eat?",
+     "answers": [
+      {
+       "hz": "我能吃两碗。",
+       "en": "I can eat two bowls."
+      },
+      {
+       "hz": "我也能吃三碗！",
+       "en": "I can eat three bowls too!"
+      }
+     ]
+    },
+    {
+     "hz": "明天我不上班。我们一起去吃饺子，好吗？",
+     "en": "I don't work tomorrow. Shall we go and eat dumplings together?",
+     "answers": [
+      {
+       "hz": "好，明天见！",
+       "en": "Yes, see you tomorrow!"
+      },
+      {
+       "hz": "不好意思，明天我没有时间。",
+       "en": "Sorry, I have no time tomorrow."
+      }
+     ]
+    }
+   ],
+   "end": {
+    "hz": "那个人也去。他是老板的爸爸！",
+    "en": "That man is going too. He's the boss's father!"
+   }
+  },
+  "title": "Tones 23: tong",
+  "seconds": 552,
+  "bytes": 4418040
  }
 ]
